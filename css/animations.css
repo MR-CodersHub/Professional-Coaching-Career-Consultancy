@@ -1,0 +1,413 @@
+/* ==========================================================================
+   CAREERSPRING – ANIMATIONS & INTERACTION SYSTEM
+   Warm & Bold Palette: Deep Espresso, Terracotta, Amber & Soft Blush
+   Coordinated, noticeable, and graceful motion design
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. KEYFRAME DEFINITIONS
+   -------------------------------------------------------------------------- */
+
+/* Pulse glow for Burnt Terracotta dots */
+@keyframes pulseTerracottaDot {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 6px var(--burnt-terracotta);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.35);
+    box-shadow: 0 0 16px var(--burnt-terracotta);
+    opacity: 1;
+  }
+}
+
+/* Pulse glow for Sunset Amber dots */
+@keyframes pulseAmberDot {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 6px var(--sunset-amber);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.35);
+    box-shadow: 0 0 16px var(--sunset-amber);
+    opacity: 1;
+  }
+}
+
+/* Gentle ambient float */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Hero Content Smooth Slide In */
+@keyframes heroContentEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Soft upward-moving glow animation along the staircase */
+@keyframes lightTrailDash {
+  0% {
+    stroke-dashoffset: 800;
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.75;
+  }
+}
+
+/* Ambient particle glimmer */
+@keyframes particleGlimmer {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translateY(0) scale(0.9);
+  }
+  50% {
+    opacity: 0.9;
+    transform: translateY(-14px) scale(1.3);
+  }
+}
+
+/* Staircase Step Progressive Reveal */
+@keyframes stepReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(35px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Milestone Staggered Pop-In */
+@keyframes milestoneSequenceIn {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85);
+  }
+  70% {
+    transform: translateY(-3px) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Woman Climbing / Poised Stride Subtle Upward Movement */
+@keyframes womanAscentMotion {
+  0%, 100% {
+    transform: translateY(0) translateZ(0);
+  }
+  50% {
+    transform: translateY(-10px) translateZ(12px);
+  }
+}
+
+/* Tab/Stage fade-in transition */
+@keyframes fadeInStage {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. HERO COORDINATED ANIMATIONS
+   -------------------------------------------------------------------------- */
+.hero-content {
+  animation: heroContentEntrance 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-title {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+}
+
+.hero-lead {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
+
+.hero-cta-group {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both;
+}
+
+.hero-trust-bar {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.6s both;
+}
+
+/* Executive Showcase Animations */
+.hero-showcase-wrapper {
+  animation: heroContentEntrance 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both;
+}
+
+.hero-portrait-card {
+  animation: heroContentEntrance 1.3s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both;
+}
+
+.hero-trajectory-card {
+  animation: heroContentEntrance 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.55s both, floatGentle 6s ease-in-out infinite 1.8s;
+}
+
+.stat-card-left {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.75s both, floatGentle 5s ease-in-out infinite 1.9s;
+}
+
+.stat-card-right {
+  animation: heroContentEntrance 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both, floatGentle 6.5s ease-in-out infinite 2.2s;
+}
+
+/* Trajectory Steps Entrance */
+.trajectory-step-item {
+  animation: fadeInStage 0.6s ease both;
+}
+
+.trajectory-step-item:nth-child(1) { animation-delay: 0.7s; }
+.trajectory-step-item:nth-child(2) { animation-delay: 0.85s; }
+.trajectory-step-item:nth-child(3) { animation-delay: 1.0s; }
+.trajectory-step-item:nth-child(4) { animation-delay: 1.15s; }
+
+/* Floating particles in Hero */
+.ambient-particle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.particle-1 { 
+  width: 12px; height: 12px; top: 22%; left: 18%; 
+  background: radial-gradient(circle, var(--burnt-terracotta) 0%, transparent 70%);
+  animation: particleGlimmer 3.8s ease-in-out infinite 0.2s; 
+}
+.particle-2 { 
+  width: 18px; height: 18px; top: 45%; right: 25%; 
+  background: radial-gradient(circle, var(--sunset-amber) 0%, transparent 70%);
+  animation: particleGlimmer 4.6s ease-in-out infinite 1.2s; 
+}
+.particle-3 { 
+  width: 10px; height: 10px; bottom: 28%; left: 42%; 
+  background: radial-gradient(circle, var(--muted-sage) 0%, transparent 70%);
+  animation: particleGlimmer 3.2s ease-in-out infinite 0.7s; 
+}
+.particle-4 { 
+  width: 15px; height: 15px; top: 15%; right: 15%; 
+  background: radial-gradient(circle, var(--sunset-amber) 0%, transparent 70%);
+  animation: particleGlimmer 5.1s ease-in-out infinite 1.8s; 
+}
+
+/* --------------------------------------------------------------------------
+   3. SCROLL-TRIGGERED REVEAL UTILITIES & FRAMER MOTION SPRINGS
+   -------------------------------------------------------------------------- */
+:root {
+  --fm-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --fm-spring-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --fm-spring-bounce: cubic-bezier(0.34, 1.35, 0.64, 1);
+  --fm-ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Framer Motion Section Foundation */
+.fm-section {
+  position: relative;
+  transition: opacity 0.8s var(--fm-spring-smooth);
+}
+
+/* Framer Motion Entry Reveal Variants */
+.fm-fade-up,
+.cs-reveal {
+  opacity: 0;
+  transform: translate3d(0, 32px, 0);
+  transition: opacity 0.8s var(--fm-spring), transform 0.8s var(--fm-spring);
+  will-change: opacity, transform;
+}
+
+.fm-fade-down {
+  opacity: 0;
+  transform: translate3d(0, -28px, 0);
+  transition: opacity 0.8s var(--fm-spring), transform 0.8s var(--fm-spring);
+  will-change: opacity, transform;
+}
+
+.fm-fade-left {
+  opacity: 0;
+  transform: translate3d(-36px, 0, 0);
+  transition: opacity 0.85s var(--fm-spring), transform 0.85s var(--fm-spring);
+  will-change: opacity, transform;
+}
+
+.fm-fade-right {
+  opacity: 0;
+  transform: translate3d(36px, 0, 0);
+  transition: opacity 0.85s var(--fm-spring), transform 0.85s var(--fm-spring);
+  will-change: opacity, transform;
+}
+
+.fm-scale-up {
+  opacity: 0;
+  transform: scale(0.92) translate3d(0, 20px, 0);
+  transition: opacity 0.8s var(--fm-spring-bounce), transform 0.8s var(--fm-spring-bounce);
+  will-change: opacity, transform;
+}
+
+/* In-View Active State (Framer Motion Animate: { opacity: 1, y: 0 }) */
+.fm-in-view.fm-fade-up,
+.fm-in-view .fm-fade-up,
+.cs-reveal.active,
+.fm-in-view.fm-fade-down,
+.fm-in-view .fm-fade-down,
+.fm-in-view.fm-fade-left,
+.fm-in-view .fm-fade-left,
+.fm-in-view.fm-fade-right,
+.fm-in-view .fm-fade-right,
+.fm-in-view.fm-scale-up,
+.fm-in-view .fm-scale-up {
+  opacity: 1 !important;
+  transform: translate3d(0, 0, 0) scale(1) !important;
+}
+
+/* Stagger Delays */
+.fm-delay-1, .delay-1 { transition-delay: 0.1s !important; }
+.fm-delay-2, .delay-2 { transition-delay: 0.2s !important; }
+.fm-delay-3, .delay-3 { transition-delay: 0.3s !important; }
+.fm-delay-4, .delay-4 { transition-delay: 0.4s !important; }
+.fm-delay-5, .delay-5 { transition-delay: 0.5s !important; }
+.fm-delay-6, .delay-6 { transition-delay: 0.6s !important; }
+
+/* Framer Motion Stagger Children Group */
+.fm-stagger-container .fm-stagger-item,
+.reveal-stagger-group > * {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0) scale(0.97);
+  transition: opacity 0.75s var(--fm-spring), transform 0.75s var(--fm-spring), box-shadow 0.35s ease, border-color 0.25s ease;
+  transition-delay: calc(var(--fm-order, 0) * 0.1s + 0.08s);
+  will-change: opacity, transform;
+}
+
+.fm-in-view .fm-stagger-item,
+.fm-stagger-container.fm-in-view .fm-stagger-item,
+.reveal-stagger-group.active > * {
+  opacity: 1 !important;
+  transform: translate3d(0, 0, 0) scale(1) !important;
+}
+
+/* Framer Motion Interactive Micro-Interactions (whileHover & whileTap) */
+.cs-btn,
+.ctrl-btn-pill,
+.theme-toggle-btn,
+.profile-toggle-btn,
+.sso-btn,
+.auth-submit-btn,
+.hero-cover-nav-btn {
+  transition: transform 0.24s var(--fm-spring), box-shadow 0.24s ease, background 0.24s ease, border-color 0.24s ease, color 0.24s ease !important;
+}
+
+.cs-btn:hover,
+.auth-submit-btn:hover {
+  transform: translateY(-2.5px) scale(1.025);
+}
+
+/* Framer Motion whileTap physics */
+.cs-btn:active,
+.auth-submit-btn:active,
+.ctrl-btn-pill:active,
+.theme-toggle-btn:active,
+.profile-toggle-btn:active,
+.sso-btn:active,
+.hero-cover-nav-btn:active {
+  transform: translateY(1.5px) scale(0.965) !important;
+  transition-duration: 0.1s !important;
+}
+
+/* Card Spring Elevation on Hover (Framer Motion smooth card lift) */
+.roadmap-card,
+.program-card,
+.service-card,
+.coach-profile-card,
+.coaches-card,
+.coaches-milestone-card,
+.blog-article-card,
+.featured-story-card,
+.insights-metric-card,
+.channel-card,
+.reason-card,
+.faq-card,
+.milestone-card,
+.student-card-item {
+  transition: transform 0.4s var(--fm-spring), box-shadow 0.4s ease, border-color 0.3s ease !important;
+}
+
+.roadmap-card:hover,
+.program-card:hover,
+.service-card:hover,
+.coach-profile-card:hover,
+.blog-article-card:hover,
+.channel-card:hover,
+.reason-card:hover {
+  transform: translateY(-7px) scale(1.012) !important;
+}
+
+/* Subtle Floating Badges (Framer Motion ambient float) */
+.badge-float,
+.eyebrow-pill .pill-dot,
+.auth-panel-eyebrow i {
+  animation: fmPulseDot 2.8s ease-in-out infinite;
+}
+
+@keyframes fmPulseDot {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. ACCESSIBILITY: REDUCED MOTION PREFERENCE
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .cs-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .climber-character-svg {
+    animation: none !important;
+  }
+
+  .trail-path-animated {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}

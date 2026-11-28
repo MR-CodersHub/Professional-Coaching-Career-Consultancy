@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Service Details | CareerSpring Career Guidance</title>
+  <meta name="description" content="Explore detailed deliverables, 1-on-1 mentorship, process timeline, and transparent pricing packages for CareerSpring's specialized career services.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='6' fill='%2328201D'/><path d='M8 24 L14 18 L18 20 L24 8' stroke='%23C65D3B' stroke-width='2.5' fill='none' stroke-linecap='round'/><circle cx='24' cy='8' r='2' fill='%23E9A847'/></svg>">
+
+  <!-- Google Fonts: DM Serif Display & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/service-detail.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="service-detail-body">
+
+  <!-- ========================================================================
+       SHARED NAVBAR (EXACT REPLICATION FROM HOME, PROGRAMS & SERVICES)
+       ======================================================================== -->
+  <header class="cs-navbar" id="main-navbar">
+    <div class="cs-container cs-navbar-inner">
+      <!-- Left: Brand Logo & Tagline -->
+      <a href="index.html" class="brand-identity" aria-label="CareerSpring Home">
+        <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">Career<span>Spring</span></span>
+          <span class="brand-tagline">Guiding Ambition. Building Futures.</span>
+        </div>
+      </a>
+
+      <!-- Center: Exactly 7 Navigation Links (Service Active) -->
+      <nav aria-label="Main Navigation">
+        <ul class="cs-nav-links">
+          <li><a href="index.html" class="cs-nav-link">Home</a></li>
+          <li><a href="home-2.html" class="cs-nav-link">Home 2</a></li>
+          <li><a href="about.html" class="cs-nav-link">About Us</a></li>
+          <li><a href="programs.html" class="cs-nav-link">Programs</a></li>
+          <li><a href="coaches.html" class="cs-nav-link">Coaches</a></li>
+          <li><a href="services.html" class="cs-nav-link active" aria-current="page">Service</a></li>
+          <li><a href="blog.html" class="cs-nav-link">Blog</a></li>
+          <li><a href="contact.html" class="cs-nav-link">Contact</a></li>
+        
+            <!-- Mobile Screen Authentication Links -->
+            <li class="mobile-nav-auth-item"><a href="login.html" class="cs-nav-link cs-nav-auth-link"><i class="bi bi-box-arrow-in-right"></i> <span>Login</span></a></li>
+            <li class="mobile-nav-auth-item"><a href="register.html" class="cs-nav-link cs-nav-auth-link signup-highlight"><i class="bi bi-person-plus"></i> <span>Sign Up</span></a></li>
+          </ul>
+      </nav>
+
+      <!-- Right: Separate Independent Controls & CTA -->
+      <div class="cs-nav-actions">
+        <!-- Separate RTL / LTR Toggle Button -->
+        <button class="ctrl-btn-pill" id="rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle Direction">
+          <i class="bi bi-translate"></i>
+          <span id="rtl-toggle-label">RTL</span>
+        </button>
+
+        <!-- Separate Light / Dark Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">
+          <span id="theme-toggle-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+          <!-- Profile User Dropdown -->
+          <div class="cs-profile-dropdown-wrapper">
+            <button class="profile-toggle-btn" id="profile-toggle-btn" title="Account / Profile" aria-label="User Account" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>
+            </button>
+            <div class="cs-profile-dropdown-menu" id="profile-dropdown-menu" role="menu">
+              <div class="profile-dropdown-header">
+                <span class="profile-dropdown-title">Account Portal</span>
+                <span class="profile-dropdown-sub">Access your dashboard</span>
+              </div>
+              <div class="profile-dropdown-divider"></div>
+              <a href="login.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-box-arrow-in-right"></i>
+                <span>Login</span>
+              </a>
+              <a href="register.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-person-plus"></i>
+                <span>Sign Up</span>
+              </a>
+            </div>
+          </div>
+
+        <!-- Consultation CTA Button -->
+        <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-open-modal="consultation">
+          <span>Book a Consultation</span>
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      
+        <!-- Mobile Hamburger Toggle -->
+        <button class="cs-mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       SECTION 01: SERVICE-SPECIFIC HERO
+       ======================================================================== -->
+  <section class="service-detail-hero" id="hero">
+    <div class="detail-hero-ambient" aria-hidden="true"></div>
+
+    <div class="cs-container">
+      <!-- Breadcrumb Navigation -->
+      <nav class="services-breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+          <li class="breadcrumb-separator"><i class="bi bi-chevron-right"></i></li>
+          <li><a href="services.html">Services</a></li>
+          <li class="breadcrumb-separator"><i class="bi bi-chevron-right"></i></li>
+          <li class="active" id="service-breadcrumb-title" aria-current="page">Service Details</li>
+        </ol>
+      </nav>
+
+      <div class="detail-hero-grid">
+        <!-- Hero Left: Content -->
+        <div class="detail-hero-content">
+          <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1.2rem;">
+            <i class="bi bi-patch-check-fill"></i>
+            <span id="hero-service-eyebrow">DEDICATED ADVISORY PRACTICE</span>
+          </div>
+
+          <h1 class="detail-hero-title" id="hero-service-title">
+            Your Experience Deserves a<br><em>Better Presentation.</em>
+          </h1>
+
+          <p class="detail-hero-lead" id="hero-service-lead">
+            Get expert guidance to create a professional resume that highlights your education, projects, skills, and potential to tier-1 hiring recruiters.
+          </p>
+
+          <!-- Starting Price & Session Meta Bar -->
+          <div class="detail-hero-meta-bar">
+            <div class="meta-bar-item">
+              <i class="bi bi-tag-fill"></i>
+              <span id="hero-starting-price">Contact for Pricing</span>
+            </div>
+            <div class="meta-bar-divider"></div>
+            <div class="meta-bar-item">
+              <i class="bi bi-clock-history"></i>
+              <span id="hero-stat-duration">2–3 Weeks</span>
+            </div>
+            <div class="meta-bar-divider"></div>
+            <div class="meta-bar-item">
+              <i class="bi bi-person-video3"></i>
+              <span id="hero-stat-format">1-on-1 Guidance</span>
+            </div>
+          </div>
+
+          <!-- Hero Actions -->
+          <div class="detail-hero-actions">
+            <button class="cs-btn cs-btn-terracotta" data-open-modal="consultation">
+              <span>Book This Service</span>
+              <i class="bi bi-arrow-right"></i>
+            </button>
+            <a href="#included" class="cs-btn cs-btn-outline">
+              <span>Explore What's Included</span>
+              <i class="bi bi-arrow-down-circle"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right: Service Visual Stage -->
+        <div class="detail-hero-visual">
+          <div class="detail-visual-stage">
+            <img src="assets/images/resume-mockup-showcase.jpg" 
+                 alt="Service presentation showcase" 
+                 id="hero-service-img"
+                 loading="eager">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 02: WHAT THIS SERVICE HELPS YOU ACHIEVE
+       ======================================================================== -->
+  <section class="service-achieve-section" id="achieve">
+    <div class="cs-container">
+      <div class="achieve-header-wrap">
+        <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1rem;">
+          <i class="bi bi-trophy-fill"></i>
+          <span>Tangible Career Outcomes</span>
+        </div>
+        <h2 class="services-section-title" id="achieve-section-title">
+          More Than Just a Document.<br><em>Your Professional Introduction.</em>
+        </h2>
+        <p class="services-section-subtitle" id="achieve-section-lead">
+          Explain the actual career benefits in simple, transparent language so you know exactly what you will walk away with.
+        </p>
+      </div>
+
+      <!-- Dynamic Points Grid -->
+      <div class="achieve-points-grid" id="achieve-points-grid">
+        <!-- Dynamically populated by js/service-detail.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 03: WHAT'S INCLUDED IN THIS SERVICE
+       ======================================================================== -->
+  <section class="service-included-section" id="included">
+    <div class="cs-container">
+      <div class="services-section-header text-center">
+        <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1rem;">
+          <i class="bi bi-box-seam-fill"></i>
+          <span>Deliverables & Inclusions</span>
+        </div>
+        <h2 class="services-section-title">
+          What's Included in<br><em>This Service.</em>
+        </h2>
+        <p class="services-section-subtitle">
+          Every deliverable is crafted 1-on-1 with industry practitioners to ensure precision, polish, and verified career results.
+        </p>
+      </div>
+
+      <!-- Deliverables Grid -->
+      <div class="included-deliverables-grid" id="included-deliverables-grid">
+        <!-- Dynamically populated by js/service-detail.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 04: HOW IT WORKS (CONNECTED TIMELINE)
+       ======================================================================== -->
+  <section class="service-how-it-works-section" id="how-it-works">
+    <div class="cs-container">
+      <div class="services-section-header text-center">
+        <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1rem;">
+          <i class="bi bi-diagram-3-fill"></i>
+          <span>Clear Advisory Journey</span>
+        </div>
+        <h2 class="services-section-title">
+          A Clear Step-by-Step Path<br><em>to Success.</em>
+        </h2>
+        <p class="services-section-subtitle">
+          A transparent 5-step collaborative workflow designed to move you from initial consultation to final verified execution.
+        </p>
+      </div>
+
+      <!-- Connected 5-Stage Timeline -->
+      <div class="process-stages-timeline" id="how-it-works-timeline">
+        <!-- Dynamically populated by js/service-detail.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 05: MEET YOUR COACH
+       ======================================================================== -->
+  <section class="service-coach-section" id="coach">
+    <div class="cs-container">
+      <div class="services-section-header text-center" style="margin-bottom: 3.2rem;">
+        <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1rem;">
+          <i class="bi bi-person-badge-fill"></i>
+          <span>Dedicated Senior Mentor</span>
+        </div>
+        <h2 class="services-section-title">
+          Meet Your Dedicated<br><em>Senior Coach.</em>
+        </h2>
+        <p class="services-section-subtitle">
+          Work directly with a veteran industry practitioner who brings real corporate hiring experience to your career trajectory.
+        </p>
+      </div>
+
+      <!-- Coach Showcase Card -->
+      <div class="coach-showcase-card">
+        <div class="coach-media-side">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" 
+               alt="Assigned career mentor" 
+               id="coach-img"
+               loading="lazy">
+        </div>
+        <div class="coach-content-side">
+          <h3 class="coach-name-display" id="coach-name">David Thorne</h3>
+          <div class="coach-role-display" id="coach-role">Resume & Personal Branding Consultant</div>
+          <p class="coach-intro-display" id="coach-intro">
+            Former technology recruitment leader with 12+ years evaluating software engineering and consulting candidates across EMEA and North America.
+          </p>
+          <a href="about.html#our-people" class="cs-btn cs-btn-outline cs-btn-sm" id="coach-profile-link">
+            <span>View Coach Profile</span>
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 06: PRICING & PACKAGES
+       ======================================================================== -->
+  <section class="service-pricing-section" id="pricing">
+    <div class="cs-container">
+      <div class="services-section-header text-center">
+        <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 1rem;">
+          <i class="bi bi-tags-fill"></i>
+          <span>Transparent Packages</span>
+        </div>
+        <h2 class="services-section-title">
+          Choose the Support That<br><em>Fits Your Goals.</em>
+        </h2>
+        <p class="services-section-subtitle">
+          Select from our structured advisory tiers below. Enquire directly for custom timing, multi-service bundles, and institutional sponsorship.
+        </p>
+      </div>
+
+      <!-- Pricing Packages Grid (Starter, Professional, Premium) -->
+      <div class="pricing-packages-grid" id="pricing-packages-grid">
+        <!-- Dynamically populated by js/service-detail.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 07: FREQUENTLY ASKED QUESTIONS
+       ======================================================================== -->
+  <section class="service-faq-section" id="faq">
+    <div class="cs-container">
+      <div class="detail-faq-container">
+        <div class="services-section-header text-center" style="margin-bottom: 2.8rem;">
+          <div class="cs-badge cs-badge-terracotta" style="margin-bottom: 0.9rem;">
+            <i class="bi bi-patch-question-fill"></i>
+            <span>Got Questions?</span>
+          </div>
+          <h2 class="services-section-title">
+            Frequently Asked<br><em>Questions.</em>
+          </h2>
+          <p class="services-section-subtitle">
+            Everything you need to know about this specific service, review sessions, deliverables, and booking.
+          </p>
+        </div>
+
+        <!-- Dynamic Service Accordion -->
+        <div class="services-accordion-list" id="service-faq-accordion" role="region" aria-label="Service Frequently Asked Questions">
+          <!-- Dynamically populated by js/service-detail.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 08: FINAL CTA
+       ======================================================================== -->
+  <section class="service-monument-cta-section" id="service-cta">
+    <div class="cs-container">
+      <div class="detail-cta-card">
+        <div class="detail-cta-ambient" aria-hidden="true"></div>
+
+        <div class="detail-cta-content">
+          <div class="cs-badge cs-badge-amber" style="margin-bottom: 1.2rem; background: rgba(233, 168, 71, 0.2); color: #E9A847; border: 1px solid rgba(233, 168, 71, 0.4);">
+            <i class="bi bi-rocket-takeoff-fill"></i>
+            <span>Take the Next Step</span>
+          </div>
+
+          <h2 class="monument-cta-title">
+            Ready to Take the Next Step<br><em>in Your Career?</em>
+          </h2>
+          <p class="monument-cta-subtitle">
+            Get the guidance you need and start building your professional future with confidence alongside an experienced mentor.
+          </p>
+
+          <div class="monument-cta-buttons">
+            <button class="cs-btn cs-btn-terracotta" data-open-modal="consultation">
+              <span>Book This Service</span>
+              <i class="bi bi-arrow-right"></i>
+            </button>
+            <a href="about.html#our-people" class="cs-btn cs-btn-outline" style="color: #FFFFFF; border-color: rgba(255,255,255,0.4);">
+              <span>Talk to a Coach</span>
+              <i class="bi bi-person-video3"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SHARED FOOTER (EXACT REPLICATION FROM HOME, PROGRAMS & SERVICES)
+       ======================================================================== -->
+  <footer class="cs-footer" id="contact">
+    <div class="cs-container">
+      <div class="footer-top-grid">
+        
+        <!-- Column 1: Brand & Ethos -->
+        <div class="footer-brand-col">
+          <div class="brand-identity" style="margin-bottom: 0.8rem;">
+            <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+            <div class="brand-text-wrap">
+              <span class="brand-name" style="color: #FFFFFF;">Career<span>Spring</span></span>
+            </div>
+          </div>
+          <div class="footer-brand-tagline">Guiding Ambition. Building Futures.</div>
+          <p class="footer-intro-text">
+            CareerSpring is an international career consultancy. We partner with ambitious students, graduates, and aspiring professionals to realize their highest market value through rigorous strategic guidance.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Spotify Podcast"><i class="bi bi-spotify"></i></a>
+          </div>
+        </div>
+
+                <!-- Column 2: Navigation Links -->
+        <div>
+          <h4 class="footer-col-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2 (Executive Suite)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="services.html">Specialized Services</a></li>
+            <li><a href="blog.html">Editorial Blog</a></li>
+            <li><a href="contact.html">Contact Advisory</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Practices -->
+        <div>
+          <h4 class="footer-col-heading">Our Practices</h4>
+          <ul class="footer-links-list">
+            <li><a href="service-detail.html?slug=resume-building-guidance">Resume Building</a></li>
+            <li><a href="service-detail.html?slug=interview-preparation">Interview Preparation</a></li>
+            <li><a href="service-detail.html?slug=career-coaching">Career Coaching</a></li>
+            <li><a href="service-detail.html?slug=professional-development">Professional Development</a></li>
+            <li><a href="service-detail.html?slug=communication-soft-skills">Communication Skills</a></li>
+            <li><a href="service-detail.html?slug=job-readiness-training">Job Readiness</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Global Advisory Offices -->
+        <div>
+          <h4 class="footer-col-heading">Global Headquarters</h4>
+          <ul class="footer-contact-items">
+            <li>
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>One Mayfair Place, Mayfair, London W1J 8AJ, United Kingdom</span>
+            </li>
+            <li>
+              <i class="bi bi-building"></i>
+              <span>590 Madison Avenue, 21st Floor, New York, NY 10022</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill"></i>
+              <span>advisory@careerspring.com</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill"></i>
+              <span>+44 (0) 20 7946 0880 / +1 (212) 555-0198</span>
+            </li>
+          </ul>
+          <div style="font-size: 0.8rem; color: #A39A8E;">
+            <i class="bi bi-clock-fill" style="color: var(--sunset-amber); margin-right: 4px;"></i>
+            <span>Advisory Hours: Mon–Fri, 08:00 – 20:00 GMT</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Legal & Copyright -->
+      <div class="footer-bottom-bar">
+        <div>
+          © 2026 CareerSpring Consultancy Group Ltd. All rights reserved. Registered in England & Wales.
+        </div>
+        <ul class="footer-legal-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="#">Client Confidentiality Code</a></li>
+          <li><a href="#">ISO 27001 Certified</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL: CONSULTATION BOOKING MODAL (SHARED OVERLAY)
+       ======================================================================== -->
+  <div class="modal-overlay" id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog-box">
+      
+      <div class="modal-header-cs">
+        <div class="modal-title-group">
+          <h3 id="modal-title">Book Your Service Consultation</h3>
+          <p>Speak directly with a dedicated career mentor to explore your path.</p>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" data-close-modal aria-label="Close Modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="modal-body-cs">
+        <form id="consultation-booking-form">
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-name">Full Name *</label>
+              <input type="text" id="client-name" class="form-control-cs" placeholder="e.g. Katherine Vance" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-email">Email Address *</label>
+              <input type="email" id="client-email" class="form-control-cs" placeholder="e.g. k.vance@university.edu" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-phone">Phone / WhatsApp *</label>
+              <input type="tel" id="client-phone" class="form-control-cs" placeholder="+44 20 7946 0991" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-program">Service of Interest *</label>
+              <select id="client-program" class="form-control-cs" required>
+                <option value="">Select a service...</option>
+                <option value="Resume Building & ATS Optimization Guidance">Resume Building & ATS Guidance</option>
+                <option value="Job Interview Mastery & Realistic Mock Drills">Interview Preparation & Mock Drills</option>
+                <option value="Professional Development & Leadership Poise">Professional Development</option>
+                <option value="1-on-1 Career Direction & Aptitude Counselling">Career Coaching & Counselling</option>
+                <option value="Communication & Workplace Soft Skills Mastery">Communication & Soft Skills</option>
+                <option value="Job Readiness Training & Corporate Launchpad">Job Readiness Training</option>
+                <option value="Strategic Career Planning & Higher Ed Admissions">Higher Ed & Career Planning</option>
+                <option value="Personal Branding & LinkedIn Career Guidance">Personal Branding & LinkedIn</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group-cs">
+            <label class="form-label-cs" for="client-notes">Your Career Goal or Selected Package</label>
+            <textarea id="client-notes" class="form-control-cs" rows="3" placeholder="Tell us about your target roles, upcoming interviews, or questions..."></textarea>
+          </div>
+
+          <div class="modal-footer-cs">
+            <button type="button" class="cs-btn cs-btn-outline cs-btn-sm" data-close-modal>Cancel</button>
+            <button type="submit" class="cs-btn cs-btn-terracotta cs-btn-sm">
+              <span>Confirm Consultation Request</span>
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </form>
+
+        <div class="booking-success-message" id="modal-booking-success">
+          <div class="success-check-icon">
+            <i class="bi bi-check2"></i>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--text-primary);">Consultation Reserved</h3>
+          <p style="font-size: 1rem; color: var(--text-secondary); max-width: 440px; margin: 0 auto 1.8rem;">
+            Thank you. Your consultation request has been received. A dedicated career mentor will reach out within 24 hours.
+          </p>
+          <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-close-modal>
+            <span>Return to Service Details</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Global Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/rtl.js"></script>
+  <script src="js/script.js"></script>
+  <!-- Service Detail Controller -->
+  <script src="js/service-detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,780 @@
+/**
+ * CareerSpring – Service Detail Page Stylesheet (css/service-detail.css)
+ * Premium Editorial Layout for Dedicated Service Landing Pages
+ * Full Dark Mode & RTL Compatibility
+ */
+
+/* ==========================================================================
+   1. GLOBAL & BODY
+   ========================================================================== */
+.service-detail-body {
+  background-color: var(--warm-ivory);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+[data-theme="dark"] .service-detail-body {
+  background-color: var(--deep-espresso);
+}
+
+/* ==========================================================================
+   2. SECTION 01: SERVICE-SPECIFIC HERO
+   ========================================================================== */
+.service-detail-hero {
+  position: relative;
+  padding: 8.5rem 0 5.5rem;
+  background-color: var(--warm-ivory);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-detail-hero {
+  background-color: var(--deep-espresso);
+}
+
+.detail-hero-ambient {
+  position: absolute;
+  top: -10%;
+  right: -5%;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 168, 71, 0.18) 0%, rgba(198, 93, 59, 0.09) 55%, transparent 75%);
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.detail-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  gap: 3.8rem;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.detail-hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.4rem, 4.4vw, 3.8rem);
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 1.3rem;
+  letter-spacing: -0.02em;
+}
+
+.detail-hero-title em,
+.detail-hero-title .serif-accent {
+  font-style: italic;
+  color: var(--burnt-terracotta);
+}
+
+.detail-hero-lead {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  max-width: 560px;
+  margin-bottom: 2rem;
+}
+
+/* Price & Meta Pill Bar */
+.detail-hero-meta-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.2rem;
+  padding: 0.9rem 1.4rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-amber);
+  border-radius: var(--radius-md);
+  width: fit-content;
+  box-shadow: 0 8px 24px rgba(40, 32, 29, 0.06);
+}
+
+[data-theme="dark"] .detail-hero-meta-bar {
+  background: #241B18;
+}
+
+.meta-bar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.meta-bar-item i {
+  color: var(--burnt-terracotta);
+  font-size: 1.1rem;
+}
+
+.meta-bar-divider {
+  width: 1px;
+  height: 22px;
+  background: var(--border-subtle);
+}
+
+.detail-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+/* Hero Visual Stage */
+.detail-hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 560px;
+}
+
+.detail-visual-stage {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 24px 55px rgba(40, 32, 29, 0.2);
+  border: 1px solid var(--border-amber);
+  animation: floatSlow 6s ease-in-out infinite;
+  background: var(--bg-card);
+}
+
+.detail-visual-stage img {
+  width: 100%;
+  height: 100%;
+  max-height: 580px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.detail-hero-visual:hover .detail-visual-stage img {
+  transform: scale(1.03);
+}
+
+/* ==========================================================================
+   3. SECTION 02: WHAT THIS SERVICE HELPS YOU ACHIEVE
+   ========================================================================== */
+.service-achieve-section {
+  padding: 6.5rem 0;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-achieve-section {
+  background-color: #241B18;
+}
+
+.achieve-header-wrap {
+  max-width: 780px;
+  margin: 0 auto 3.8rem;
+  text-align: center;
+}
+
+.achieve-points-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+}
+
+.achieve-point-card {
+  background: var(--warm-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+[data-theme="dark"] .achieve-point-card {
+  background: var(--deep-espresso);
+}
+
+.achieve-point-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-amber);
+  box-shadow: 0 16px 36px rgba(40, 32, 29, 0.1);
+}
+
+.achieve-icon-wrap {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: rgba(198, 93, 59, 0.12);
+  color: var(--burnt-terracotta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin-bottom: 1.4rem;
+}
+
+.achieve-point-title {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+}
+
+.achieve-point-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. SECTION 03: WHAT'S INCLUDED IN THIS SERVICE
+   ========================================================================== */
+.service-included-section {
+  padding: 6.5rem 0;
+  background-color: var(--warm-ivory);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-included-section {
+  background-color: var(--deep-espresso);
+}
+
+.included-deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+  margin-top: 3.5rem;
+}
+
+.included-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2.2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  position: relative;
+}
+
+[data-theme="dark"] .included-card {
+  background: #241B18;
+}
+
+.included-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--burnt-terracotta);
+  box-shadow: 0 16px 36px rgba(40, 32, 29, 0.1);
+}
+
+.included-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+}
+
+.included-badge-num {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--burnt-terracotta);
+}
+
+.included-check-icon {
+  font-size: 1.3rem;
+  color: #2E7D32;
+}
+
+.included-card-title {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+}
+
+.included-card-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ==========================================================================
+   5. SECTION 04: HOW IT WORKS (CONNECTED TIMELINE)
+   ========================================================================== */
+.service-how-it-works-section {
+  padding: 6.5rem 0;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-how-it-works-section {
+  background-color: #241B18;
+}
+
+.process-stages-timeline {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.4rem;
+  position: relative;
+  margin-top: 3.8rem;
+}
+
+.process-stages-timeline::before {
+  content: '';
+  position: absolute;
+  top: 35px;
+  left: 40px;
+  right: 40px;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, var(--burnt-terracotta) 0, var(--burnt-terracotta) 8px, transparent 8px, transparent 16px);
+  z-index: 1;
+}
+
+.process-stage-card {
+  background: var(--warm-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+[data-theme="dark"] .process-stage-card {
+  background: var(--deep-espresso);
+}
+
+.process-stage-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--burnt-terracotta);
+  box-shadow: 0 14px 30px rgba(40, 32, 29, 0.12);
+}
+
+.process-node-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 2px solid var(--burnt-terracotta);
+  color: var(--burnt-terracotta);
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.3rem;
+  box-shadow: 0 6px 14px rgba(198, 93, 59, 0.15);
+}
+
+[data-theme="dark"] .process-node-circle {
+  background: #241B18;
+}
+
+.process-stage-card:hover .process-node-circle {
+  background: var(--burnt-terracotta);
+  color: #FFFFFF;
+}
+
+.process-stage-title {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+  line-height: 1.3;
+}
+
+.process-stage-desc {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==========================================================================
+   6. SECTION 05: MEET YOUR COACH
+   ========================================================================== */
+.service-coach-section {
+  padding: 6.5rem 0;
+  background-color: var(--warm-ivory);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-coach-section {
+  background-color: var(--deep-espresso);
+}
+
+.coach-showcase-card {
+  max-width: 920px;
+  margin: 0 auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  box-shadow: 0 20px 45px rgba(40, 32, 29, 0.1);
+}
+
+[data-theme="dark"] .coach-showcase-card {
+  background: #241B18;
+}
+
+.coach-media-side {
+  height: 100%;
+  min-height: 380px;
+  position: relative;
+  overflow: hidden;
+}
+
+.coach-media-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.coach-showcase-card:hover .coach-media-side img {
+  transform: scale(1.04);
+}
+
+.coach-content-side {
+  padding: 3.2rem;
+}
+
+.coach-name-display {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.coach-role-display {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--burnt-terracotta);
+  margin-bottom: 1.4rem;
+}
+
+.coach-intro-display {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+/* ==========================================================================
+   7. SECTION 06: PRICING & PACKAGES
+   ========================================================================== */
+.service-pricing-section {
+  padding: 6.5rem 0;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-pricing-section {
+  background-color: #241B18;
+}
+
+.pricing-packages-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3.5rem;
+  align-items: stretch;
+}
+
+.pricing-package-card {
+  background: var(--warm-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 3rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+[data-theme="dark"] .pricing-package-card {
+  background: var(--deep-espresso);
+}
+
+.pricing-package-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--border-amber);
+  box-shadow: 0 20px 45px rgba(40, 32, 29, 0.12);
+}
+
+/* Featured / Recommended Tier */
+.pricing-package-card.featured-tier {
+  border: 2px solid var(--burnt-terracotta);
+  background: var(--bg-card);
+  box-shadow: 0 22px 50px rgba(198, 93, 59, 0.15);
+  transform: scale(1.03);
+}
+
+[data-theme="dark"] .pricing-package-card.featured-tier {
+  background: #281D1A;
+}
+
+.pricing-package-card.featured-tier:hover {
+  transform: scale(1.03) translateY(-6px);
+}
+
+.pricing-popular-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--burnt-terracotta);
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.35rem 1rem;
+  border-radius: var(--radius-full);
+  box-shadow: 0 6px 16px rgba(198, 93, 59, 0.35);
+  white-space: nowrap;
+}
+
+.pricing-card-header {
+  margin-bottom: 1.8rem;
+}
+
+.pricing-tier-tag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--burnt-terracotta);
+  display: inline-block;
+  margin-bottom: 0.6rem;
+}
+
+.pricing-package-name {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+  line-height: 1.25;
+}
+
+.pricing-package-desc {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.pricing-price-box {
+  padding: 1.4rem 0;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.8rem;
+}
+
+.pricing-amount {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+.pricing-period {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.3rem;
+  font-weight: 600;
+}
+
+.pricing-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex-grow: 1;
+}
+
+.pricing-features-list li {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.5;
+}
+
+.pricing-features-list li i {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* ==========================================================================
+   8. SECTION 07: FAQS & SECTION 08: FINAL CTA
+   ========================================================================== */
+.service-faq-section {
+  padding: 6.5rem 0 5rem;
+  background-color: var(--warm-ivory);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-faq-section {
+  background-color: var(--deep-espresso);
+}
+
+.detail-faq-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.service-monument-cta-section {
+  padding: 6rem 0;
+  background: var(--bg-card);
+  position: relative;
+  overflow: hidden;
+  transition: background-color var(--transition-base);
+}
+
+[data-theme="dark"] .service-monument-cta-section {
+  background: #241B18;
+}
+
+.detail-cta-card {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #28201D 0%, #1A1412 100%);
+  border-radius: var(--radius-xl);
+  padding: 4.5rem 3.5rem;
+  text-align: center;
+  color: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 28px 60px rgba(40, 32, 29, 0.35);
+  border: 1px solid rgba(233, 168, 71, 0.25);
+}
+
+.detail-cta-ambient {
+  position: absolute;
+  top: -30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 550px;
+  height: 550px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(198, 93, 59, 0.25) 0%, rgba(233, 168, 71, 0.12) 50%, transparent 75%);
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.detail-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   9. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1199.98px) {
+  .pricing-packages-grid,
+  .achieve-points-grid,
+  .included-deliverables-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-stages-timeline {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .process-stages-timeline::before {
+    display: none;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .detail-hero-grid,
+  .coach-showcase-card {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .pricing-package-card.featured-tier {
+    transform: none;
+  }
+  .pricing-package-card.featured-tier:hover {
+    transform: translateY(-6px);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .pricing-packages-grid,
+  .achieve-points-grid,
+  .included-deliverables-grid,
+  .process-stages-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .coach-content-side {
+    padding: 2.2rem 1.6rem;
+  }
+
+  .detail-cta-card {
+    padding: 3rem 1.5rem;
+  }
+}
+
+
+/* Two-Line Section Titles: Second Line Distinctive Font & Color */
+.services-section-title em,
+.services-section-title .serif-accent,
+.detail-hero-title em,
+.detail-hero-title .serif-accent,
+.achieve-header-wrap h2 em,
+.achieve-header-wrap h2 .serif-accent,
+.monument-cta-title em,
+.monument-cta-title .serif-accent {
+  font-family: var(--font-serif);
+  font-style: italic !important;
+  color: var(--burnt-terracotta, #DE5A34) !important;
+}
+
+[data-theme="dark"] .services-section-title em,
+[data-theme="dark"] .services-section-title .serif-accent,
+[data-theme="dark"] .detail-hero-title em,
+[data-theme="dark"] .detail-hero-title .serif-accent,
+[data-theme="dark"] .achieve-header-wrap h2 em,
+[data-theme="dark"] .achieve-header-wrap h2 .serif-accent,
+[data-theme="dark"] .monument-cta-title em,
+[data-theme="dark"] .monument-cta-title .serif-accent {
+  color: var(--burnt-terracotta-light, #DE7958) !important;
+}

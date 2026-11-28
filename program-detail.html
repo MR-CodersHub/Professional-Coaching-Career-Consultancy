@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Program Details | CareerSpring Student Guidance</title>
+  <meta name="description" content="Explore detailed curricula, verified outcomes, structure, and 1-on-1 mentorship for CareerSpring's premier career guidance programs.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='6' fill='%2328201D'/><path d='M8 24 L14 18 L18 20 L24 8' stroke='%23C65D3B' stroke-width='2.5' fill='none' stroke-linecap='round'/><circle cx='24' cy='8' r='2' fill='%23E9A847'/></svg>">
+
+  <!-- Google Fonts: DM Serif Display & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/programs.css">
+  <link rel="stylesheet" href="css/program-detail.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="program-detail-body">
+
+  <!-- ========================================================================
+       SHARED NAVBAR (EXACT REPLICATION FROM HOME 1, HOME 2, ABOUT, PROGRAMS)
+       ======================================================================== -->
+  <header class="cs-navbar" id="main-navbar">
+    <div class="cs-container cs-navbar-inner">
+      <!-- Left: Brand Logo & Tagline -->
+      <a href="index.html" class="brand-identity" aria-label="CareerSpring Home">
+        <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">Career<span>Spring</span></span>
+          <span class="brand-tagline">Guiding Ambition. Building Futures.</span>
+        </div>
+      </a>
+
+      <!-- Center: Navigation Links (Programs Active) -->
+      <nav aria-label="Main Navigation">
+        <ul class="cs-nav-links">
+          <li><a href="index.html" class="cs-nav-link">Home</a></li>
+          <li><a href="home-2.html" class="cs-nav-link">Home 2</a></li>
+          <li><a href="about.html" class="cs-nav-link">About Us</a></li>
+          <li><a href="programs.html" class="cs-nav-link active" aria-current="page">Programs</a></li>
+          <li><a href="coaches.html" class="cs-nav-link">Coaches</a></li>
+          <li><a href="services.html" class="cs-nav-link">Service</a></li>
+          <li><a href="blog.html" class="cs-nav-link">Blog</a></li>
+          <li><a href="contact.html" class="cs-nav-link">Contact</a></li>
+        
+            <!-- Mobile Screen Authentication Links -->
+            <li class="mobile-nav-auth-item"><a href="login.html" class="cs-nav-link cs-nav-auth-link"><i class="bi bi-box-arrow-in-right"></i> <span>Login</span></a></li>
+            <li class="mobile-nav-auth-item"><a href="register.html" class="cs-nav-link cs-nav-auth-link signup-highlight"><i class="bi bi-person-plus"></i> <span>Sign Up</span></a></li>
+          </ul>
+      </nav>
+
+      <!-- Right: Separate Independent Controls & CTA -->
+      <div class="cs-nav-actions">
+        <!-- Separate RTL / LTR Toggle Button -->
+        <button class="ctrl-btn-pill" id="rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle Direction">
+          <i class="bi bi-translate"></i>
+          <span id="rtl-toggle-label">RTL</span>
+        </button>
+
+        <!-- Separate Light / Dark Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">
+          <span id="theme-toggle-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+          <!-- Profile User Dropdown -->
+          <div class="cs-profile-dropdown-wrapper">
+            <button class="profile-toggle-btn" id="profile-toggle-btn" title="Account / Profile" aria-label="User Account" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>
+            </button>
+            <div class="cs-profile-dropdown-menu" id="profile-dropdown-menu" role="menu">
+              <div class="profile-dropdown-header">
+                <span class="profile-dropdown-title">Account Portal</span>
+                <span class="profile-dropdown-sub">Access your dashboard</span>
+              </div>
+              <div class="profile-dropdown-divider"></div>
+              <a href="login.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-box-arrow-in-right"></i>
+                <span>Login</span>
+              </a>
+              <a href="register.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-person-plus"></i>
+                <span>Sign Up</span>
+              </a>
+            </div>
+          </div>
+
+        <!-- Consultation CTA Button -->
+        <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-open-modal="consultation">
+          <span>Book a Consultation</span>
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      
+        <!-- Mobile Hamburger Toggle -->
+        <button class="cs-mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       SECTION 1: PROGRAM HERO (DYNAMIC)
+       ======================================================================== -->
+  <section class="program-detail-hero" id="hero">
+    <div class="hero-ambient-glow"></div>
+    <div class="hero-dot-pattern"></div>
+
+    <div class="cs-container position-relative">
+      
+      <!-- Working Breadcrumb Navigation: Home > Programs > Program Name -->
+      <nav class="programs-breadcrumb cs-reveal" aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="breadcrumb-separator"><i class="bi bi-chevron-right"></i></li>
+          <li class="breadcrumb-item"><a href="programs.html">Programs</a></li>
+          <li class="breadcrumb-separator"><i class="bi bi-chevron-right"></i></li>
+          <li class="breadcrumb-item active" id="program-breadcrumb-title" aria-current="page">Program Details</li>
+        </ol>
+      </nav>
+
+      <!-- Hero Main Grid -->
+      <div class="detail-hero-grid">
+        
+        <!-- Left Side: Editorial Typography & Actions -->
+        <div class="detail-hero-content cs-reveal">
+          <div class="eyebrow-pill terracotta-variant mb-3">
+            <span class="pill-dot"></span>
+            <span id="hero-program-eyebrow">COMPREHENSIVE CURRICULUM</span>
+          </div>
+
+          <h1 class="detail-hero-title" id="hero-program-title">
+            Program Details – <span class="serif-accent">Your Path Forward.</span>
+          </h1>
+
+          <p class="detail-hero-lead" id="hero-program-lead">
+            Discover our tailored program structure designed to give you practical capabilities, 1-on-1 mentor guidance, and verified career outcomes.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="detail-hero-btns">
+            <button class="cs-btn cs-btn-terracotta" data-open-modal="consultation">
+              <span>Enroll Now • Schedule Call</span>
+              <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+            <a href="#about-program" class="cs-btn cs-btn-outline">
+              <span>Explore Curriculum</span>
+              <i class="bi bi-arrow-down-circle ms-1"></i>
+            </a>
+          </div>
+
+          <!-- Hero Program Stats Grid -->
+          <div class="detail-stats-grid" id="hero-program-stats">
+            <!-- Dynamically populated stats -->
+          </div>
+        </div>
+
+        <!-- Right Side: Program Hero Photograph -->
+        <div class="detail-hero-visual cs-reveal delay-1">
+          <div class="detail-photo-stage">
+            <div class="photo-ambient-ring"></div>
+            <div class="detail-photo-frame">
+              <img id="hero-program-img" 
+                   src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" 
+                   alt="CareerSpring Program Session" 
+                   class="detail-main-img" 
+                   loading="eager">
+              <div class="detail-badge-pill" id="hero-program-badge">Verified Career Track</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 2: ABOUT THIS PROGRAM
+       ======================================================================== -->
+  <section class="about-program-section section-spacing" id="about-program">
+    <div class="cs-container">
+      
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill amber-variant">
+          <span class="pill-dot"></span>
+          <span>CURRICULUM DEEP DIVE</span>
+        </div>
+        <h2 class="section-title" id="about-program-title">
+          About the <span class="serif-accent">Program</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          Explore why this structured learning track exists, what tangible skills you will develop, and how our mentors guide you through every milestone.
+        </p>
+      </div>
+
+      <div class="about-program-grid cs-reveal delay-1">
+        
+        <!-- Left: Detailed Narrative & Objectives -->
+        <div class="about-narrative-card">
+          <h3 class="about-block-heading">Program Overview</h3>
+          <p class="about-p-text" id="about-program-desc-1">
+            Loading program overview...
+          </p>
+          <p class="about-p-text" id="about-program-desc-2">
+            Loading secondary details...
+          </p>
+
+          <div class="about-objectives-box">
+            <h4 class="objectives-title"><i class="bi bi-bullseye me-2 text-terracotta"></i>Core Program Objectives</h4>
+            <ul class="objectives-checklist" id="about-objectives-list">
+              <!-- Dynamically populated -->
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Who Should Join Cards -->
+        <div class="who-should-join-column">
+          <div class="who-join-header">
+            <span class="eyebrow-pill terracotta-variant">IDEAL CANDIDATES</span>
+            <h3 class="who-join-title">Who Should Join?</h3>
+            <p class="who-join-sub">Designed specifically for ambitious students and graduates seeking competitive career acceleration.</p>
+          </div>
+
+          <div class="who-join-cards-stack" id="about-who-join-list">
+            <!-- Dynamically populated who should join cards -->
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 3: WHAT YOU'LL LEARN (MODULAR CURRICULUM)
+       ======================================================================== -->
+  <section class="what-you-learn-section section-spacing" id="curriculum">
+    <div class="cs-container">
+      
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill terracotta-variant">
+          <span class="pill-dot"></span>
+          <span>STEP-BY-STEP MODULES</span>
+        </div>
+        <h2 class="section-title" id="curriculum-program-title">
+          What You Will <span class="serif-accent">Learn & Master.</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          A modular, sequential curriculum constructed around live workplace requirements and actionable skills.
+        </p>
+      </div>
+
+      <div class="modules-editorial-grid cs-reveal delay-1" id="curriculum-modules-grid">
+        <!-- Dynamically populated 4 learning modules -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 4: PROGRAM BENEFITS & ADVANTAGES
+       ======================================================================== -->
+  <section class="program-benefits-section section-spacing" id="benefits">
+    <div class="cs-container">
+      
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill amber-variant">
+          <span class="pill-dot"></span>
+          <span>TANGIBLE IMPACT</span>
+        </div>
+        <h2 class="section-title" id="benefits-program-title">
+          Key Advantages & <span class="serif-accent">Career Benefits.</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          Move from passive learning to proactive execution with mentorship assets designed to give you a decisive recruitment advantage.
+        </p>
+      </div>
+
+      <div class="benefits-cards-grid cs-reveal delay-1" id="benefits-cards-grid">
+        <!-- Dynamically populated 4 benefit cards -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 5: PROGRAM STRUCTURE & TIMELINE
+       ======================================================================== -->
+  <section class="program-structure-section section-spacing" id="structure">
+    <div class="cs-container">
+      
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill terracotta-variant">
+          <span class="pill-dot"></span>
+          <span>MILESTONES & PACING</span>
+        </div>
+        <h2 class="section-title" id="structure-program-title">
+          Structured <span class="serif-accent">Learning Stages.</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          Clear stage-by-stage framework ensuring consistent, measurable progress from day one.
+        </p>
+      </div>
+
+      <!-- Structure Meta Bar (Duration & Format) -->
+      <div class="structure-meta-bar cs-reveal delay-1" id="structure-meta-bar">
+        <!-- Dynamically populated duration & format -->
+      </div>
+
+      <!-- 4 Stages Sequential Timeline -->
+      <div class="stages-timeline-grid cs-reveal delay-1" id="structure-stages-timeline">
+        <!-- Dynamically populated 4 stages -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 6: FREQUENTLY ASKED QUESTIONS (ACCORDION)
+       ======================================================================== -->
+  <section class="program-faq-section section-spacing" id="faq-section">
+    <div class="cs-container">
+      
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill amber-variant">
+          <span class="pill-dot"></span>
+          <span>PROGRAM FAQS</span>
+        </div>
+        <h2 class="section-title" id="faq-program-title">
+          Frequently Asked <span class="serif-accent">Questions.</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          Answers to common questions regarding session schedules, prerequisites, deliverables, and mentor interaction.
+        </p>
+      </div>
+
+      <div class="programs-accordion cs-reveal delay-1" id="program-faq-accordion">
+        <!-- Dynamically populated FAQ accordion -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 7: ENROLLMENT CTA BANNER
+       ======================================================================== -->
+  <section class="program-enrollment-cta-section" id="cta">
+    <div class="cs-container">
+      <div class="cta-monument-banner cs-reveal">
+        <div class="cta-banner-content text-center">
+          
+          <div class="eyebrow-pill terracotta-variant mb-3 mx-auto">
+            <span class="pill-dot"></span>
+            <span>TAKE THE NEXT STEP</span>
+          </div>
+
+          <h2 class="cta-banner-title" id="cta-program-title">
+            Ready to Take the Next Step <br>
+            <span class="serif-accent">in Your Career?</span>
+          </h2>
+
+          <p class="cta-banner-lead mx-auto">
+            Speak directly with a dedicated CareerSpring mentor to discuss your goals, review the curriculum, and secure your place in the upcoming cohort.
+          </p>
+
+          <div class="cta-banner-btns justify-content-center">
+            <button class="cs-btn cs-btn-light" data-open-modal="consultation">
+              <span>Enroll Now • Book Consultation</span>
+              <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+            <a href="programs.html" class="cs-btn cs-btn-outline-light">
+              <span>Explore All Programs</span>
+              <i class="bi bi-grid ms-1"></i>
+            </a>
+          </div>
+
+          <div class="cta-trust-row justify-content-center">
+            <div class="trust-signal-item">
+              <i class="bi bi-shield-check"></i>
+              <span>100% Confidential Consultation</span>
+            </div>
+            <div class="trust-signal-item">
+              <i class="bi bi-calendar3"></i>
+              <span>Flexible University Timetable</span>
+            </div>
+            <div class="trust-signal-item">
+              <i class="bi bi-award"></i>
+              <span>Verified CareerSpring Certificate</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SHARED FOOTER (EXACT REPLICATION FROM HOME 1, HOME 2, ABOUT US)
+       ======================================================================== -->
+  <footer class="cs-footer" id="contact">
+    <div class="cs-container">
+      <div class="footer-top-grid">
+        
+        <!-- Column 1: Brand & Ethos -->
+        <div class="footer-brand-col">
+          <div class="brand-identity" style="margin-bottom: 0.8rem;">
+            <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+            <div class="brand-text-wrap">
+              <span class="brand-name" style="color: #FFFFFF;">Career<span>Spring</span></span>
+            </div>
+          </div>
+          <div class="footer-brand-tagline">Guiding Ambition. Building Futures.</div>
+          <p class="footer-intro-text">
+            CareerSpring is an international career consultancy. We partner with ambitious students, graduates, and aspiring professionals to realize their highest market value through rigorous strategic guidance.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Spotify Podcast"><i class="bi bi-spotify"></i></a>
+          </div>
+        </div>
+
+                <!-- Column 2: Navigation Links -->
+        <div>
+          <h4 class="footer-col-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2 (Executive Suite)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="services.html">Specialized Services</a></li>
+            <li><a href="blog.html">Editorial Blog</a></li>
+            <li><a href="contact.html">Contact Advisory</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Our Programs -->
+        <!-- Column 3: Our Programs -->
+        <div>
+          <h4 class="footer-col-heading">Our Programs</h4>
+          <ul class="footer-links-list">
+            <li><a href="program-detail.html?slug=resume-building-ats-guidance">Resume Building & ATS Optimization</a></li>
+            <li><a href="program-detail.html?slug=interview-mastery-coaching">Job Interview Mastery & Mocks</a></li>
+            <li><a href="program-detail.html?slug=career-direction-counselling">Career Direction & Counseling</a></li>
+            <li><a href="program-detail.html?slug=workplace-communication-presence">Professional Development & Poise</a></li>
+            <li><a href="program-detail.html?slug=job-readiness-training">Job Readiness & Corporate Launchpad</a></li>
+            <li><a href="program-detail.html?slug=higher-education-admissions">Higher Education & Admissions</a></li>
+          </ul>
+        </div>
+        <!-- Column 4: Contact Details -->
+        <div>
+          <h4 class="footer-col-heading">Contact Details</h4>
+          <ul class="footer-contact-items">
+            <li>
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>One Canada Square, Canary Wharf, London E14 5AA, United Kingdom</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill"></i>
+              <span>+44 20 7946 0991 (Global Client Line)</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill"></i>
+              <span>advisory@careerspring.org</span>
+            </li>
+            <li>
+              <i class="bi bi-clock-fill"></i>
+              <span>Mon – Fri: 08:00 – 19:00 GMT (Sessions available worldwide 24/7)</span>
+            </li>
+          </ul>
+        </div>
+
+      </div> <!-- end .footer-top-grid -->
+
+      <!-- Footer Bottom Legal & Copyright -->
+      <div class="footer-bottom-bar">
+        <div>
+          © 2026 CareerSpring Consultancy Group Ltd. All rights reserved. Registered in England & Wales.
+        </div>
+        <ul class="footer-legal-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="contact.html">Client Confidentiality Code</a></li>
+          <li><a href="contact.html">ISO 27001 Certified</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL: CONSULTATION BOOKING MODAL (SHARED OVERLAY)
+       ======================================================================== -->
+  <div class="modal-overlay" id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog-box">
+      
+      <div class="modal-header-cs">
+        <div class="modal-title-group">
+          <h3 id="modal-title">Book Your Program Consultation</h3>
+          <p>Speak directly with a dedicated career mentor to explore your path.</p>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" data-close-modal aria-label="Close Modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="modal-body-cs">
+        <form id="consultation-booking-form">
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-name">Full Name *</label>
+              <input type="text" id="client-name" class="form-control-cs" placeholder="e.g. Katherine Vance" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-email">Email Address *</label>
+              <input type="email" id="client-email" class="form-control-cs" placeholder="e.g. k.vance@university.edu" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-phone">Phone / WhatsApp *</label>
+              <input type="tel" id="client-phone" class="form-control-cs" placeholder="+44 20 7946 0991" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-program">Program of Interest *</label>
+              <select id="client-program" class="form-control-cs" required>
+                <option value="Career Counseling">Career Counseling</option>
+                <option value="Skill Development">Skill Development</option>
+                <option value="Professional Growth">Professional Growth</option>
+                <option value="Internship Support">Internship Support</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group-cs">
+            <label class="form-label-cs" for="client-notes">Your Career Goal or Current Challenge</label>
+            <textarea id="client-notes" class="form-control-cs" rows="3" placeholder="Tell us about the opportunity, internships, or questions you would like help with..."></textarea>
+          </div>
+
+          <div class="modal-footer-cs">
+            <button type="button" class="cs-btn cs-btn-outline cs-btn-sm" data-close-modal>Cancel</button>
+            <button type="submit" class="cs-btn cs-btn-terracotta cs-btn-sm">
+              <span>Confirm Consultation Request</span>
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </form>
+
+        <div class="booking-success-message" id="modal-booking-success">
+          <div class="success-check-icon">
+            <i class="bi bi-check2"></i>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--text-primary);">Consultation Reserved</h3>
+          <p style="font-size: 1rem; color: var(--text-secondary); max-width: 440px; margin: 0 auto 1.8rem;">
+            Thank you. Your consultation request has been received. A dedicated career mentor will reach out within 24 hours.
+          </p>
+          <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-close-modal>
+            <span>Return to Overview</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Global Scripts -->
+  <script src="js/theme.js"></script>
+  <script src="js/rtl.js"></script>
+  <script src="js/script.js"></script>
+  <!-- Program Details Dynamic Controller Script -->
+  <script src="js/program-detail.js"></script>
+</body>
+</html>

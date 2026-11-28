@@ -1,0 +1,1202 @@
+/* ==========================================================================
+   CAREERSPRING – RESPONSIVE & RTL STYLESHEET
+   Flawless adaptation across Mobile, Tablet, Laptop, Desktop + Full RTL Support
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. LAPTOP & LARGE TABLETS (<= 1200px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .cs-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .cs-nav-links {
+    gap: 1.1rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 48% 52%;
+    gap: 1.5rem;
+  }
+
+  .hero-title {
+    font-size: 2.9rem;
+  }
+
+  .programs-asymmetric-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .services-grid-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dispatch-magazine-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-editorial-grid {
+    gap: 3rem;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 2.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. TABLETS & SMALL LAPTOPS (<= 992px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 992px) {
+
+  /* Mobile Header Top Row: Brand (Same as Desktop in 1 Line) & Controls (RTL, Theme, Hamburger) */
+  .cs-navbar {
+    padding: 0.65rem 0;
+  }
+
+  .cs-navbar .cs-container {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .cs-navbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  /* Logo and CareerSpring SAME as Desktop: In one line */
+  .brand-identity {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    min-width: 0;
+    text-decoration: none;
+  }
+
+  .brand-emblem {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  .brand-emblem svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .brand-text-wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-width: 0;
+  }
+
+  .brand-name {
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    line-height: 1.1;
+    color: var(--text-primary);
+    white-space: nowrap;
+    display: inline-block;
+    letter-spacing: -0.015em;
+  }
+
+  .brand-name span {
+    color: var(--burnt-terracotta, #DE5A34);
+    display: inline;
+    font-family: var(--font-serif);
+    font-style: normal;
+  }
+
+  .brand-tagline {
+    display: none !important;
+  }
+
+  /* Top Right Controls Group: RTL, Theme Toggle, Hamburger Button */
+  .cs-nav-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.35rem !important;
+    flex-shrink: 0 !important;
+    margin-left: auto;
+  }
+
+  .ctrl-btn-pill {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem;
+    height: 32px;
+    padding: 0 0.55rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    border-radius: 100px;
+    flex-shrink: 0;
+  }
+
+  .theme-toggle-btn {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .theme-toggle-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .cs-mobile-toggle {
+    display: flex !important;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    gap: 4px;
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+    z-index: 1060;
+  }
+
+  .cs-mobile-toggle span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background-color: currentColor;
+    transition: transform var(--transition-fast), opacity var(--transition-fast);
+  }
+
+  .cs-mobile-toggle.active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .cs-mobile-toggle.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .cs-mobile-toggle.active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .cs-nav-actions .cs-btn {
+    display: none !important;
+  }
+
+  /* Mobile Navigation Drawer */
+  .cs-nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 290px;
+    max-width: 85vw;
+    height: 100vh;
+    background-color: var(--bg-card);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5rem 2rem 2.5rem;
+    gap: 1.25rem;
+    box-shadow: -10px 0 40px rgba(40, 32, 29, 0.35);
+    transition: right 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1050;
+    overflow-y: auto;
+  }
+
+  .cs-nav-links.active {
+    right: 0 !important;
+  }
+
+  .section-spacing {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  /* Navbar Mobile Drawer */
+  .cs-mobile-toggle {
+    display: flex;
+  }
+
+  .cs-nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 320px;
+    height: 100vh;
+    background-color: var(--bg-card);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 6rem 2.5rem 3rem;
+    gap: 1.6rem;
+    box-shadow: -10px 0 40px rgba(40, 32, 29, 0.25);
+    transition: right var(--transition-smooth);
+    z-index: 1050;
+    overflow-y: auto;
+  }
+
+  .cs-nav-links.active {
+    right: 0;
+  }
+
+  .cs-nav-link {
+    font-size: 1.15rem;
+    width: 100%;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 0.8rem;
+  }
+
+  .cs-nav-actions .cs-btn {
+    display: none;
+  }
+
+  /* Hero Stacking */
+  .hero-section {
+    padding-top: 7rem;
+    padding-bottom: 4rem;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero-content {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .hero-lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-trust-bar {
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .hero-visual-stage {
+    min-height: auto;
+    height: auto;
+    max-width: 580px;
+    margin: 0 auto;
+    justify-content: center;
+  }
+
+  .hero-showcase-wrapper {
+    margin: 0 auto;
+  }
+
+  .hero-trajectory-card {
+    left: -4%;
+    width: 290px;
+  }
+
+  /* Career Roadmap Responsive (<= 992px) */
+  .roadmap-cards-horizontal-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .horizontal-ladder-track {
+    padding: 1.1rem 1.2rem;
+  }
+
+  .track-nodes-row {
+    gap: 0.6rem;
+  }
+
+  .ladder-step-node {
+    padding: 0.35rem 0.65rem;
+  }
+
+  .node-label {
+    font-size: 0.68rem;
+  }
+
+  /* Methodology Stage Card */
+  .method-stage-card {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 2.5rem;
+  }
+
+  /* Coaches Grid */
+  .coaches-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer Grid */
+  .footer-top-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  .footer-brand-col {
+    grid-column: span 2;
+    padding-right: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. MOBILE PHONES (<= 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+
+  /* Project / Hero Heading in 2 Lines on Mobile with 2nd line font & color styling */
+  .hero-title,
+  .coaches-hero-title,
+  .section-title {
+    font-size: clamp(1.65rem, 6.2vw, 2.2rem) !important;
+    line-height: 1.2 !important;
+  }
+
+  .hero-title .serif-accent,
+  .hero-title em,
+  .coaches-hero-title .serif-accent,
+  .coaches-hero-title em {
+    display: inline-block;
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--burnt-terracotta, #DE5A34) !important;
+    font-weight: 500;
+  }
+
+  .section-spacing {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .section-title {
+    font-size: 2.1rem;
+  }
+
+  .hero-title {
+    font-size: 2.3rem;
+  }
+
+  .hero-visual-stage {
+    min-height: auto;
+    height: auto;
+    width: 100%;
+  }
+
+  .hero-showcase-wrapper {
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-portrait-card {
+    width: 100%;
+    margin: 0;
+  }
+
+  .portrait-img-wrap {
+    height: 380px;
+  }
+
+  .hero-trajectory-card {
+    position: static;
+    width: 100%;
+    margin-top: 1.25rem;
+    left: 0;
+    top: 0;
+  }
+
+  .hero-floating-stat-card {
+    position: static;
+    width: 100%;
+    margin-top: 0.75rem;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+  }
+
+  .hero-geo-coordinates {
+    display: none;
+  }
+
+  .roadmap-cards-horizontal-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .horizontal-ladder-track {
+    overflow-x: auto;
+    padding: 1rem;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .track-nodes-row {
+    min-width: 500px;
+  }
+
+  .roadmap-card {
+    padding: 1.5rem 1.3rem;
+  }
+
+  .stage-title {
+    font-size: 1.3rem;
+  }
+
+  .featured-program-showcase {
+    padding: 2rem 1.5rem;
+  }
+
+  .featured-curriculum-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .methodology-timeline-nav {
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    justify-content: center;
+  }
+
+  .methodology-timeline-nav::before,
+  .methodology-progress-line {
+    display: none;
+  }
+
+  .methodology-step-node {
+    width: 44%;
+  }
+
+  .stage-deliverables {
+    grid-template-columns: 1fr;
+  }
+
+  .method-stage-card {
+    padding: 1.8rem;
+  }
+
+  .method-stage-graphic img {
+    height: 240px;
+  }
+
+  .coaches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .story-quote-text {
+    font-size: 1.25rem;
+  }
+
+  .story-alumni-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .alumni-metric-stat {
+    text-align: left;
+  }
+
+  .cta-main-title {
+    font-size: 2.2rem;
+  }
+
+  .cta-actions-wrap .cs-btn {
+    width: 100%;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-brand-col {
+    grid-column: span 1;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.2rem;
+  }
+
+  .footer-legal-links {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .article-reader-box {
+    padding: 2rem 1.5rem;
+  }
+
+  .article-reader-title {
+    font-size: 1.7rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. ULTRA SMALL MOBILE (<= 480px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group .cs-btn {
+    width: 100%;
+  }
+
+  .hero-visual-stage {
+    min-height: auto;
+    height: auto;
+  }
+
+  .portrait-img-wrap {
+    height: 320px;
+  }
+
+  .trust-caption {
+    font-size: 0.75rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. COMPREHENSIVE RTL (RIGHT-TO-LEFT) SUPPORT
+   -------------------------------------------------------------------------- */
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .brand-identity {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .cs-nav-links {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+[dir="rtl"] .cs-nav-link::after {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .about-quote-box {
+  padding-left: 0;
+  padding-right: 2rem;
+  border-left: none;
+  border-right: 3.5px solid var(--burnt-terracotta);
+}
+
+[dir="rtl"] .featured-program-showcase::after {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .segment-arrow {
+  transform: scaleX(-1);
+  left: 0;
+  right: auto;
+}
+
+[dir="rtl"] .horizontal-energy-trail {
+  animation-direction: reverse;
+}
+
+[dir="rtl"] .avatar-stack img {
+  margin-left: 0;
+  margin-right: -10px;
+}
+
+[dir="rtl"] .avatar-stack img:first-child {
+  margin-right: 0;
+}
+
+[dir="rtl"] .trust-badge-plus {
+  margin-left: 0;
+  margin-right: -10px;
+}
+
+[dir="rtl"] .trust-rating-val {
+  margin-left: 0;
+  margin-right: 0.3rem;
+}
+
+[dir="rtl"] .coach-tag-credential {
+  right: auto;
+  left: 15px;
+}
+
+[dir="rtl"] .story-quote-symbol {
+  right: auto;
+  left: 2.5rem;
+  transform: scaleX(-1);
+}
+
+[dir="rtl"] .alumni-metric-stat {
+  text-align: left;
+}
+
+[dir="rtl"] .footer-col-heading::after {
+  left: auto;
+  right: 0;
+}
+
+[dir="rtl"] .footer-links-list a:hover {
+  padding-left: 0;
+  padding-right: 6px;
+}
+
+[dir="rtl"] .hero-geo-coordinates {
+  left: auto;
+  right: 2.5rem;
+}
+
+[dir="rtl"] .hero-portrait-card {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .portrait-status-badge {
+  right: auto;
+  left: 24px;
+}
+
+[dir="rtl"] .hero-trajectory-card {
+  left: auto;
+  right: -8%;
+}
+
+[dir="rtl"] .trajectory-steps-list::before {
+  left: auto;
+  right: 14px;
+}
+
+[dir="rtl"] .stat-card-left {
+  left: auto;
+  right: 2%;
+}
+
+[dir="rtl"] .stat-card-right {
+  right: auto;
+  left: -6%;
+}
+
+[dir="rtl"] .modal-header-cs {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .modal-footer-cs {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .article-reader-close {
+  right: auto;
+  left: 1.5rem;
+}
+
+[dir="rtl"] .cs-mobile-toggle span {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+[dir="rtl"] .cs-nav-links {
+  right: auto;
+  left: -100%;
+  box-shadow: 10px 0 40px rgba(40, 32, 29, 0.25);
+  transition: left var(--transition-smooth);
+}
+
+[dir="rtl"] .cs-nav-links.active {
+  left: 0;
+}
+
+
+/* ==========================================================================
+   MOBILE NAVBAR & HAMBURGER NAVIGATION DRAWER (ROCK-SOLID COMPACT FIT)
+   ========================================================================== */
+@media (max-width: 991px) {
+  .cs-navbar {
+    padding: 0.6rem 0 !important;
+    overflow-x: clip !important;
+  }
+
+  .cs-navbar .cs-navbar-inner,
+  .cs-navbar-inner.cs-container,
+  .cs-navbar .cs-container {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    gap: 6px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  /* Logo & CareerSpring: Exactly the same as desktop in ONE horizontal line */
+  .brand-identity {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    flex-shrink: 1 !important;
+    min-width: 0 !important;
+    text-decoration: none !important;
+  }
+
+  .brand-emblem {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 8px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .brand-emblem svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .brand-text-wrap {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    min-width: 0 !important;
+  }
+
+  .brand-name {
+    font-family: var(--font-serif) !important;
+    font-size: 1.12rem !important;
+    line-height: 1.1 !important;
+    color: var(--text-primary) !important;
+    white-space: nowrap !important;
+    display: inline-block !important;
+    letter-spacing: -0.015em !important;
+  }
+
+  .brand-name span {
+    color: var(--burnt-terracotta, #DE5A34) !important;
+    display: inline !important;
+    font-family: var(--font-serif) !important;
+    font-style: normal !important;
+  }
+
+  .brand-tagline {
+    display: none !important;
+  }
+
+  /* Right Controls: RTL, Theme, and Hamburger Toggle ALL Visible in Top Row */
+  .cs-nav-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    flex-shrink: 0 !important;
+    margin-left: auto !important;
+  }
+
+  .ctrl-btn-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    height: 32px !important;
+    padding: 0 7px !important;
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+    border-radius: 100px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .theme-toggle-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 32px !important;
+    height: 32px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    flex-shrink: 0 !important;
+  }
+
+  .theme-toggle-btn svg {
+    width: 15px !important;
+    height: 15px !important;
+  }
+
+  /* Hamburger Button - Guaranteed on-screen and fully clickable */
+  .cs-mobile-toggle {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 34px !important;
+    height: 34px !important;
+    border-radius: 8px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    padding: 0 !important;
+    flex-shrink: 0 !important;
+    cursor: pointer !important;
+    position: relative !important;
+    z-index: 1060 !important;
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-subtle) !important;
+    color: var(--text-primary) !important;
+  }
+
+  .cs-mobile-toggle span {
+    display: block !important;
+    width: 18px !important;
+    height: 2px !important;
+    background-color: currentColor !important;
+    border-radius: 2px !important;
+    transition: transform var(--transition-fast), opacity var(--transition-fast) !important;
+  }
+
+  .cs-mobile-toggle.active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg) !important;
+  }
+
+  .cs-mobile-toggle.active span:nth-child(2) {
+    opacity: 0 !important;
+  }
+
+  .cs-mobile-toggle.active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg) !important;
+  }
+
+  .cs-nav-actions .cs-btn {
+    display: none !important;
+  }
+
+  /* Mobile Drawer Menu (Slides open when hamburger is clicked) */
+  .cs-nav-links {
+    position: fixed !important;
+    top: 0 !important;
+    right: -100% !important;
+    width: 280px !important;
+    max-width: 85vw !important;
+    height: 100vh !important;
+    background-color: var(--bg-card) !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    padding: 5rem 1.8rem 2.5rem !important;
+    gap: 1.1rem !important;
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.4) !important;
+    transition: right 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    z-index: 1050 !important;
+    overflow-y: auto !important;
+    display: flex !important;
+    list-style: none !important;
+    margin: 0 !important;
+  }
+
+  .cs-nav-links.active {
+    right: 0 !important;
+  }
+
+  .cs-nav-links .cs-nav-link {
+    font-size: 1.12rem !important;
+    font-weight: 600 !important;
+    color: var(--text-primary) !important;
+    display: block !important;
+    width: 100% !important;
+    padding: 0.65rem 0 !important;
+    border-bottom: 1px solid var(--border-subtle) !important;
+    text-decoration: none !important;
+  }
+
+  .cs-nav-links .cs-nav-link.active,
+  .cs-nav-links .cs-nav-link:hover {
+    color: var(--burnt-terracotta, #DE5A34) !important;
+  }
+
+  /* RTL Support for Mobile Drawer */
+  [dir="rtl"] .cs-nav-links {
+    right: auto !important;
+    left: -100% !important;
+    box-shadow: 10px 0 40px rgba(0, 0, 0, 0.4) !important;
+    transition: left 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+
+  [dir="rtl"] .cs-nav-links.active {
+    left: 0 !important;
+  }
+}
+
+
+/* ==========================================================================
+   MOBILE SCREEN FIXES: MODAL ACCESSIBILITY, ABOUT US HERO & PROGRAMS DISPLAY
+   ========================================================================== */
+
+/* 1. Bulletproof Mobile Modal (Never Cut Off, Always Scrollable & Closeable) */
+@media (max-width: 768px) {
+  .modal-overlay {
+    padding: 0.5rem !important;
+    align-items: center !important;
+  }
+
+  .modal-dialog-box {
+    max-height: calc(100vh - 1.2rem) !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+    margin: auto !important;
+  }
+
+  .modal-header-cs {
+    padding: 0.9rem 1.1rem !important;
+  }
+
+  .modal-title-group h3 {
+    font-size: 1.2rem !important;
+  }
+
+  .modal-title-group p {
+    font-size: 0.78rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .modal-close-btn {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    min-height: 38px !important;
+  }
+
+  .modal-body-cs {
+    padding: 1.1rem !important;
+  }
+
+  .form-grid-2 {
+    grid-template-columns: 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  .form-group-cs {
+    margin-bottom: 0.85rem !important;
+  }
+
+  .modal-footer-cs {
+    padding: 0.85rem 1.1rem !important;
+    flex-direction: row !important;
+    justify-content: flex-end !important;
+    gap: 0.6rem !important;
+  }
+
+  .modal-footer-cs .cs-btn {
+    padding: 0.55rem 0.95rem !important;
+    font-size: 0.82rem !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* 2. About Us Hero Mentoring Visual: Centered & Balanced on Mobile */
+@media (max-width: 768px) {
+  .about-hero-mentoring-stage {
+    min-height: auto !important;
+    padding: 1.5rem 0.5rem !important;
+    margin: 1.5rem auto 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    overflow: hidden !important;
+  }
+
+  .mentoring-png-wrapper {
+    width: 100% !important;
+    max-width: 340px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .mentoring-hero-png {
+    width: 100% !important;
+    max-width: 320px !important;
+    min-height: auto !important;
+    max-height: 380px !important;
+    transform: none !important;
+    margin: 0 auto !important;
+    display: block !important;
+  }
+
+  .mentoring-stage-backdrop {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 320px !important;
+    max-height: 320px !important;
+  }
+
+  .floating-student-chip {
+    padding: 0.55rem 0.8rem !important;
+    max-width: 200px !important;
+    gap: 0.5rem !important;
+  }
+
+  .floating-student-chip .chip-icon-box {
+    width: 32px !important;
+    height: 32px !important;
+    font-size: 1rem !important;
+  }
+
+  .floating-student-chip .chip-info strong {
+    font-size: 0.76rem !important;
+  }
+
+  .floating-student-chip .chip-info span {
+    font-size: 0.68rem !important;
+  }
+
+  .chip-guidance {
+    top: 8px !important;
+    left: 8px !important;
+  }
+
+  .chip-success {
+    bottom: 8px !important;
+    right: 8px !important;
+  }
+}
+
+/* 3. Programs Page: Guarantee All 8 Cards Are Visible & Beautiful on Mobile */
+@media (max-width: 991px) {
+  .cs-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    visibility: visible !important;
+  }
+
+  .explore-cards-grid,
+  .program-pillar-card {
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: grid !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .explore-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+    margin-top: 2rem !important;
+  }
+
+  .program-pillar-card {
+    grid-template-columns: 1fr !important;
+    display: grid !important;
+    width: 100% !important;
+  }
+
+  .pillar-image-wrap {
+    min-height: 200px !important;
+    height: 220px !important;
+  }
+
+  .pillar-card-img {
+    height: 100% !important;
+    width: 100% !important;
+    object-fit: cover !important;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   BLOG PAGE MOBILE SCREEN PERFECTION (<= 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .blog-articles-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .blog-article-card {
+    width: 100% !important;
+  }
+
+  .article-card-media {
+    height: 210px !important;
+  }
+
+  .article-card-title {
+    font-size: 1.25rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .article-card-footer {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 0.6rem !important;
+  }
+
+  .card-author-chip {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.6rem !important;
+  }
+
+  .insights-metrics-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.25rem !important;
+  }
+
+  .stat-editorial-card {
+    width: 100% !important;
+    padding: 1.4rem !important;
+  }
+
+  .skills-benchmark-cards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.2rem !important;
+  }
+
+  .blog-category-nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    padding-bottom: 0.8rem !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 0.6rem !important;
+    justify-content: flex-start !important;
+  }
+
+  .category-nav-btn {
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+  }
+}

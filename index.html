@@ -1,0 +1,1561 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>CareerSpring | Guiding Ambition. Building Futures. — Premium Career Consultancy</title>
+  <meta name="description" content="CareerSpring is an elite international career consultancy providing executive coaching, interview preparation, resume advisory, and leadership development for ambitious professionals worldwide.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='8' fill='%231F1612'/><path d='M16 5 L4 11 L16 17 L28 11 Z' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><path d='M8 15 v4.5 c0 2.2 3.6 4 8 4 s8 -1.8 8 -4 V15' stroke='%23DE5A34' stroke-width='2' fill='none' stroke-linecap='round'/><path d='M16 18 L23 11 M23 11 H18 M23 11 V16' stroke='%23E9A847' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/><circle cx='27' cy='14' r='1.5' fill='%23E9A847'/></svg>"><rect width='32' height='32' rx='6' fill='%2328201D'/><path d='M8 24 L14 18 L18 20 L24 8' stroke='%23C65D3B' stroke-width='2.5' fill='none' stroke-linecap='round'/><circle cx='24' cy='8' r='2' fill='%23E9A847'/></svg>">
+
+  <!-- Google Fonts: DM Serif Display & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       NAVBAR (EXACT 7 LINKS + SEPARATE INDEPENDENT CONTROLS)
+       ======================================================================== -->
+  <header class="cs-navbar" id="main-navbar">
+    <div class="cs-container cs-navbar-inner">
+      <!-- Left: Brand Logo & Tagline -->
+      <a href="#hero" class="brand-identity" aria-label="CareerSpring Home">
+        <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+        <div class="brand-text-wrap">
+          <span class="brand-name">Career<span>Spring</span></span>
+          <span class="brand-tagline">Guiding Ambition. Building Futures.</span>
+        </div>
+      </a>
+
+      <!-- Center: Exactly 7 Navigation Links in Exact Order -->
+      <nav aria-label="Main Navigation">
+        <ul class="cs-nav-links">
+          <li><a href="#hero" class="cs-nav-link active">Home</a></li>
+          <li><a href="home-2.html" class="cs-nav-link">Home 2</a></li>
+          <li><a href="about.html" class="cs-nav-link">About Us</a></li>
+          <li><a href="programs.html" class="cs-nav-link">Programs</a></li>
+          <li><a href="coaches.html" class="cs-nav-link">Coaches</a></li>
+          <li><a href="services.html" class="cs-nav-link">Service</a></li>
+          <li><a href="blog.html" class="cs-nav-link">Blog</a></li>
+          <li><a href="contact.html" class="cs-nav-link">Contact</a></li>
+        
+            <!-- Mobile Screen Authentication Links -->
+            <li class="mobile-nav-auth-item"><a href="login.html" class="cs-nav-link cs-nav-auth-link"><i class="bi bi-box-arrow-in-right"></i> <span>Login</span></a></li>
+            <li class="mobile-nav-auth-item"><a href="register.html" class="cs-nav-link cs-nav-auth-link signup-highlight"><i class="bi bi-person-plus"></i> <span>Sign Up</span></a></li>
+          </ul>
+      </nav>
+
+      <!-- Right: Separate Independent Controls & CTA -->
+      <div class="cs-nav-actions">
+        <!-- Separate RTL / LTR Toggle Button -->
+        <button class="ctrl-btn-pill" id="rtl-toggle-btn" title="Toggle RTL / LTR Direction" aria-label="Toggle Direction">
+          <i class="bi bi-translate"></i>
+          <span id="rtl-toggle-label">RTL</span>
+        </button>
+
+        <!-- Separate Light / Dark Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">
+          <span id="theme-toggle-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+        </button>
+          <!-- Profile User Dropdown -->
+          <div class="cs-profile-dropdown-wrapper">
+            <button class="profile-toggle-btn" id="profile-toggle-btn" title="Account / Profile" aria-label="User Account" aria-expanded="false">
+              <i class="bi bi-person-circle"></i>
+            </button>
+            <div class="cs-profile-dropdown-menu" id="profile-dropdown-menu" role="menu">
+              <div class="profile-dropdown-header">
+                <span class="profile-dropdown-title">Account Portal</span>
+                <span class="profile-dropdown-sub">Access your dashboard</span>
+              </div>
+              <div class="profile-dropdown-divider"></div>
+              <a href="login.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-box-arrow-in-right"></i>
+                <span>Login</span>
+              </a>
+              <a href="register.html" class="profile-dropdown-item" role="menuitem">
+                <i class="bi bi-person-plus"></i>
+                <span>Sign Up</span>
+              </a>
+            </div>
+          </div>
+
+        <!-- Consultation CTA Button -->
+        <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-open-modal="consultation">
+          <span>Book a Consultation</span>
+          <i class="bi bi-arrow-right"></i>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="cs-mobile-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       SECTION 01: HERO SECTION – ATMOSPHERIC ARCHITECTURAL BACKGROUND &
+       EXECUTIVE TRAJECTORY SHOWCASE
+       ======================================================================== -->
+  <section class="hero-section" id="hero">
+    <!-- Rich Layered Executive Background -->
+    <div class="hero-backdrop-visual">
+      <!-- Architectural Glass & Skyline Photography Layer -->
+      <div class="hero-bg-photo" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2200&q=85');"></div>
+      <!-- Sophisticated Gradient Overlay (Adapts in Light & Dark Mode) -->
+      <div class="hero-bg-overlay"></div>
+      <!-- Fine Architectural Coordinate Grid -->
+      <div class="hero-backdrop-grid"></div>
+      <!-- Warm Ambient Volumetric Glows -->
+      <div class="hero-ambient-glow hero-glow-primary"></div>
+      <div class="hero-ambient-glow hero-glow-secondary"></div>
+      <!-- Elevation & Strategic Coordinate Markers -->
+      <div class="hero-geo-coordinates">
+        <span>LAT 40.7128° N, 74.0060° W</span>
+        <span class="geo-sep">•</span>
+        <span>ELEVATION +450M</span>
+        <span class="geo-sep">•</span>
+        <span>EXECUTIVE STRATEGY HUB</span>
+      </div>
+    </div>
+
+    <div class="cs-container">
+      <div class="hero-grid">
+        <!-- Left Side: Text Composition & Value Proposition -->
+        <div class="hero-content">
+          <!-- Strategic Eyebrow Pill -->
+          <div class="eyebrow-pill">
+            <span class="pill-dot"></span>
+            <span>EXECUTIVE ADVISORY & CAREER ELEVATION</span>
+          </div>
+
+          <!-- Main Heading -->
+          <h1 class="hero-title">
+            Every Step Forward,<br>
+            <span class="serif-accent">A Stronger Future.</span>
+          </h1>
+
+          <!-- Supporting Description -->
+          <p class="hero-lead">
+            Empowering senior executives, founders, and ambitious leaders to break through career ceilings through bespoke 1-on-1 career strategy, global board placement, and executive leadership advisory.
+          </p>
+
+          <!-- Primary & Secondary CTA Group -->
+          <div class="hero-cta-group">
+            <a href="#programs" class="cs-btn cs-btn-terracotta">
+              <span>Explore Programs</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+            <button class="cs-btn cs-btn-outline" data-open-modal="consultation">
+              <span>Book a Consultation</span>
+              <i class="bi bi-calendar2-check"></i>
+            </button>
+          </div>
+
+          <!-- Trust Proof Bar -->
+          <div class="hero-trust-bar">
+            <div class="avatar-stack">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Executive Alumni" width="40" height="40">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Executive Alumni" width="40" height="40">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Executive Alumni" width="40" height="40">
+              <span class="trust-badge-plus">+14k</span>
+            </div>
+            <div class="trust-text-block">
+              <div class="trust-rating">
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <span class="trust-rating-val">4.96 / 5.0</span>
+              </div>
+              <span class="trust-caption">98.4% Advancement rate across 14,000+ ambitious leaders worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Executive Trajectory & Achievement Showcase -->
+        <div class="hero-visual-stage">
+          <div class="hero-showcase-wrapper">
+            
+            <!-- Main Portrait Frame: Confident Executive Leader in Modern Architectural Setting -->
+            <div class="hero-portrait-card">
+              <div class="portrait-img-wrap">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85" 
+                     alt="Executive Leader - CareerSpring Alumni" 
+                     class="hero-portrait-img"
+                     width="520" 
+                     height="620">
+                <div class="portrait-gradient-overlay"></div>
+              </div>
+
+              <!-- Live Advisory Status Badge -->
+              <div class="portrait-status-badge">
+                <span class="status-pulse-dot"></span>
+                <span>Advisory Sessions Active • London & NY</span>
+              </div>
+
+              <!-- Portrait Bottom Caption -->
+              <div class="portrait-caption-pill">
+                <div class="caption-name">Elena Rostova</div>
+                <div class="caption-role">Chief Strategy Officer • Appointed 2026</div>
+              </div>
+            </div>
+
+            <!-- Floating Card 1: Ascending Career Trajectory Roadmap (4 Milestones) -->
+            <div class="hero-trajectory-card">
+              <div class="trajectory-card-header">
+                <div class="trajectory-header-left">
+                  <div class="trajectory-icon"><i class="bi bi-graph-up"></i></div>
+                  <div>
+                    <div class="trajectory-title">Career Ascension Roadmap</div>
+                    <div class="trajectory-sub">Sequential Milestone Progression</div>
+                  </div>
+                </div>
+                <span class="trajectory-live-pill">LIVE TRACK</span>
+              </div>
+
+              <div class="trajectory-steps-list">
+                <!-- Milestone 01: Discover -->
+                <div class="trajectory-step-item step-completed">
+                  <div class="step-marker">
+                    <span class="step-num">01</span>
+                    <i class="bi bi-check2"></i>
+                  </div>
+                  <div class="step-info">
+                    <div class="step-label">DISCOVER</div>
+                    <div class="step-desc">Competency & Market Value Audit</div>
+                  </div>
+                  <span class="step-status">Completed</span>
+                </div>
+
+                <!-- Milestone 02: Prepare -->
+                <div class="trajectory-step-item step-completed">
+                  <div class="step-marker">
+                    <span class="step-num">02</span>
+                    <i class="bi bi-check2"></i>
+                  </div>
+                  <div class="step-info">
+                    <div class="step-label">PREPARE</div>
+                    <div class="step-desc">Executive Positioning & Narrative</div>
+                  </div>
+                  <span class="step-status">Completed</span>
+                </div>
+
+                <!-- Milestone 03: Grow -->
+                <div class="trajectory-step-item step-active">
+                  <div class="step-marker">
+                    <span class="step-num">03</span>
+                    <span class="step-pulse"></span>
+                  </div>
+                  <div class="step-info">
+                    <div class="step-label">GROW</div>
+                    <div class="step-desc">Confidential Headhunter Access</div>
+                  </div>
+                  <span class="step-status active">In Progress</span>
+                </div>
+
+                <!-- Milestone 04: Achieve (Summit) -->
+                <div class="trajectory-step-item step-summit">
+                  <div class="step-marker">
+                    <i class="bi bi-trophy-fill"></i>
+                  </div>
+                  <div class="step-info">
+                    <div class="step-label">ACHIEVE</div>
+                    <div class="step-desc">C-Suite & Board Placement</div>
+                  </div>
+                  <span class="step-status summit">Summit</span>
+                </div>
+              </div>
+
+              <!-- Trajectory Progress Bar -->
+              <div class="trajectory-progress-wrap">
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 78%;"></div>
+                </div>
+                <div class="progress-bar-meta">
+                  <span>Advancement Velocity</span>
+                  <span class="progress-pct">78% to Summit</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Card 2: Executive Placement Metrics -->
+            <div class="hero-floating-stat-card stat-card-left">
+              <div class="stat-icon-wrap terracotta-glow">
+                <i class="bi bi-graph-up-arrow"></i>
+              </div>
+              <div class="stat-body">
+                <div class="stat-metric-val">+87%</div>
+                <div class="stat-metric-label">Career Velocity & Comp</div>
+              </div>
+            </div>
+
+            <!-- Floating Card 3: Board & C-Suite Verified -->
+            <div class="hero-floating-stat-card stat-card-right">
+              <div class="stat-icon-wrap amber-glow">
+                <i class="bi bi-award-fill"></i>
+              </div>
+              <div class="stat-body">
+                <div class="stat-metric-val">Top 1%</div>
+                <div class="stat-metric-label">Global Leadership Tier</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 02: THE CAREER GROWTH ROADMAP (CENTRAL ASCENDING LADDER)
+       ======================================================================== -->
+  <section class="about-section roadmap-section section-spacing" id="about">
+    <div class="cs-container">
+      <!-- Section Header -->
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill">
+          <span class="pill-dot"></span>
+          <span>YOUR PATH TO PROGRESS</span>
+        </div>
+        <h2 class="section-title">
+          Every Great Career Begins With a <span class="serif-accent">Clear Direction.</span>
+        </h2>
+        <p class="section-subtitle mx-auto">
+          A structured journey designed to help you understand your potential, define your goals, strengthen your professional skills and move confidently towards your future.
+        </p>
+      </div>
+
+      <!-- Horizontal Career Journey Continuum Stage -->
+      <div class="career-roadmap-stage horizontal-layout">
+        
+        <!-- Horizontal Ascending Ladder Spine / Track -->
+        <div class="horizontal-ladder-track">
+          <!-- Continuous Dual Architectural Rails -->
+          <div class="ladder-track-rail rail-top">
+            <span class="horizontal-energy-trail"></span>
+          </div>
+          <div class="ladder-track-rail rail-bottom">
+            <span class="horizontal-energy-trail"></span>
+          </div>
+
+          <!-- 4 Sequential Stepping Nodes along the Track -->
+          <div class="track-nodes-row">
+            <!-- Node 01: Discover -->
+            <div class="ladder-step-node node-1 active" data-step="1">
+              <div class="node-ring">
+                <span class="node-num">01</span>
+                <span class="node-pulse"></span>
+              </div>
+              <span class="node-label">01 DISCOVER</span>
+            </div>
+
+            <!-- Direction Connector 1 -> 2 -->
+            <div class="track-connector-segment">
+              <span class="segment-line"></span>
+              <i class="bi bi-chevron-right segment-arrow"></i>
+            </div>
+
+            <!-- Node 02: Define -->
+            <div class="ladder-step-node node-2" data-step="2">
+              <div class="node-ring">
+                <span class="node-num">02</span>
+                <span class="node-pulse"></span>
+              </div>
+              <span class="node-label">02 DEFINE</span>
+            </div>
+
+            <!-- Direction Connector 2 -> 3 -->
+            <div class="track-connector-segment">
+              <span class="segment-line"></span>
+              <i class="bi bi-chevron-right segment-arrow"></i>
+            </div>
+
+            <!-- Node 03: Prepare -->
+            <div class="ladder-step-node node-3" data-step="3">
+              <div class="node-ring">
+                <span class="node-num">03</span>
+                <span class="node-pulse"></span>
+              </div>
+              <span class="node-label">03 PREPARE</span>
+            </div>
+
+            <!-- Direction Connector 3 -> 4 -->
+            <div class="track-connector-segment">
+              <span class="segment-line"></span>
+              <i class="bi bi-chevron-right segment-arrow"></i>
+            </div>
+
+            <!-- Node 04: Achieve (Summit) -->
+            <div class="ladder-step-node node-4 summit-node" data-step="4">
+              <div class="node-ring">
+                <i class="bi bi-trophy-fill"></i>
+                <span class="node-pulse summit-pulse"></span>
+              </div>
+              <span class="node-label summit-text">04 ACHIEVE • APEX</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Horizontal Stage Information Cards (All Visible in Viewport) -->
+        <div class="roadmap-cards-horizontal-grid">
+          
+          <!-- STEP 01 – DISCOVER (Sage) -->
+          <div class="roadmap-card card-discover cs-reveal">
+            <div class="card-tier-indicator">
+              <span class="tier-badge sage-badge">STEP 01 • FOUNDATION</span>
+              <span class="tier-step-num">01</span>
+            </div>
+
+            <div class="card-icon-header">
+              <div class="stage-icon-wrap sage-icon">
+                <i class="bi bi-compass"></i>
+              </div>
+              <div>
+                <h3 class="stage-title">DISCOVER</h3>
+                <span class="stage-tagline">Self-Awareness & Diagnostic</span>
+              </div>
+            </div>
+
+            <p class="roadmap-card-desc">
+              Understand your strengths, interests, skills and career aspirations through comprehensive diagnostic evaluations, leadership style auditing, and personalized capability benchmarking.
+            </p>
+
+            <ul class="stage-milestones-list">
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Executive Strength Diagnostic</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Career Motivators Clarification</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Market Valuation Audit</span>
+              </li>
+            </ul>
+
+            <div class="stage-card-footer">
+              <span class="stage-status-label">Deliverable:</span>
+              <span class="stage-deliverable-pill">Career Audit Profile</span>
+            </div>
+          </div>
+
+          <!-- STEP 02 – DEFINE (Amber) -->
+          <div class="roadmap-card card-define cs-reveal delay-1">
+            <div class="card-tier-indicator">
+              <span class="tier-badge amber-badge">STEP 02 • STRATEGY</span>
+              <span class="tier-step-num">02</span>
+            </div>
+
+            <div class="card-icon-header">
+              <div class="stage-icon-wrap amber-icon">
+                <i class="bi bi-bullseye"></i>
+              </div>
+              <div>
+                <h3 class="stage-title">DEFINE</h3>
+                <span class="stage-tagline">Target Clarity & Roadmap</span>
+              </div>
+            </div>
+
+            <p class="roadmap-card-desc">
+              Identify your career direction, set clear goals and create a personalised action plan designed to bridge the gap between your current standing and target executive opportunities.
+            </p>
+
+            <ul class="stage-milestones-list">
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>3-to-5 Year Strategic Roadmap</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Compensation Modeling</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Executive Value Proposition</span>
+              </li>
+            </ul>
+
+            <div class="stage-card-footer">
+              <span class="stage-status-label">Deliverable:</span>
+              <span class="stage-deliverable-pill">Career Master Strategy</span>
+            </div>
+          </div>
+
+          <!-- STEP 03 – PREPARE (Terracotta) -->
+          <div class="roadmap-card card-prepare cs-reveal delay-2">
+            <div class="card-tier-indicator">
+              <span class="tier-badge terracotta-badge">STEP 03 • CAPABILITY</span>
+              <span class="tier-step-num">03</span>
+            </div>
+
+            <div class="card-icon-header">
+              <div class="stage-icon-wrap terracotta-icon">
+                <i class="bi bi-person-badge"></i>
+              </div>
+              <div>
+                <h3 class="stage-title">PREPARE</h3>
+                <span class="stage-tagline">Profile & Executive Presence</span>
+              </div>
+            </div>
+
+            <p class="roadmap-card-desc">
+              Build your professional profile, improve interview skills and develop the capabilities needed to succeed through immersive boardroom simulations and narrative refinement.
+            </p>
+
+            <ul class="stage-milestones-list">
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Executive Bio & LinkedIn Repositioning</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Search Committee Simulations</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>High-Stakes Negotiation Coaching</span>
+              </li>
+            </ul>
+
+            <div class="stage-card-footer">
+              <span class="stage-status-label">Deliverable:</span>
+              <span class="stage-deliverable-pill">Executive Portfolio</span>
+            </div>
+          </div>
+
+          <!-- STEP 04 – ACHIEVE (Prestige Gold & Espresso Summit) -->
+          <div class="roadmap-card card-achieve summit-card cs-reveal delay-3">
+            <div class="card-tier-indicator">
+              <span class="tier-badge summit-badge">STEP 04 • SUMMIT</span>
+              <span class="tier-step-num">04</span>
+            </div>
+
+            <div class="card-icon-header">
+              <div class="stage-icon-wrap gold-icon">
+                <i class="bi bi-trophy-fill"></i>
+              </div>
+              <div>
+                <h3 class="stage-title">ACHIEVE</h3>
+                <span class="stage-tagline">Leadership Apex & Execution</span>
+              </div>
+            </div>
+
+            <p class="roadmap-card-desc">
+              Move forward with confidence, pursue the right opportunities and take the next step in your career backed by discreet headhunter introductions and executive placement counsel.
+            </p>
+
+            <ul class="stage-milestones-list">
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Direct Access to Retained Search</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>Multi-Offer Equity Advisory</span>
+              </li>
+              <li>
+                <i class="bi bi-check2-circle"></i>
+                <span>First 100 Days Launch Support</span>
+              </li>
+            </ul>
+
+            <div class="stage-card-footer">
+              <span class="stage-status-label">Deliverable:</span>
+              <span class="stage-deliverable-pill summit-pill">Target Career Secured</span>
+            </div>
+          </div>
+
+        </div>
+
+      <!-- Bottom Interactive Roadmap Action Banner -->
+      <div class="roadmap-bottom-cta cs-reveal text-center mt-5">
+        <div class="cta-inner-badge">
+          <i class="bi bi-shield-check"></i>
+          <span>Every CareerSpring client is paired with a dedicated Senior Strategic Advisor</span>
+        </div>
+        <div class="mt-3">
+          <button class="cs-btn cs-btn-terracotta" data-open-modal="consultation">
+            <span>Begin Your Step 01 Discovery</span>
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 03: HOME 2 DESTINATION – EXECUTIVE IMMERSION (DARK THEME FIXED)
+       ======================================================================== -->
+  <section class="section-spacing executive-immersion-section" id="executive-immersion">
+    <div class="cs-container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 cs-reveal">
+          <div class="eyebrow-pill amber-variant">
+            <span class="pill-dot"></span>
+            <span>EXECUTIVE SUITE IMMERSION • HOME 2</span>
+          </div>
+          <h2 class="section-title">
+            The Executive Transition <span style="color: var(--burnt-terracotta); font-style: italic;">Accelerator</span>
+          </h2>
+          <!-- Subheading Fixed for Dark Theme Visibility -->
+          <p class="immersion-lead-text">
+            A premier high-altitude simulation curriculum for senior executives preparing for C-Suite, Managing Director, and Board of Directors appointments.
+          </p>
+          <div class="d-flex flex-column gap-3 mb-4">
+            <div class="immersion-feature-box">
+              <div class="p-2 rounded" style="background: var(--burnt-terracotta-subtle); color: var(--burnt-terracotta);">
+                <i class="bi bi-cpu fs-5"></i>
+              </div>
+              <div>
+                <h4>Predictive Trajectory Modeling</h4>
+                <p>Forecasting executive demand cycles and compensation valuation across Tier-1 markets.</p>
+              </div>
+            </div>
+            <div class="immersion-feature-box">
+              <div class="p-2 rounded" style="background: var(--muted-sage-subtle); color: var(--muted-sage);">
+                <i class="bi bi-camera-reels fs-5"></i>
+              </div>
+              <div>
+                <h4>Boardroom War-Room Simulations</h4>
+                <p>Recorded stress-testing scenarios with former Fortune 100 search committee leaders.</p>
+              </div>
+            </div>
+          </div>
+          <button class="cs-btn cs-btn-espresso" data-open-modal="consultation">
+            <span>Explore Executive Suite</span>
+            <i class="bi bi-arrow-right"></i>
+          </button>
+        </div>
+        
+        <div class="col-lg-6 cs-reveal delay-1">
+          <div class="immersion-apex-card">
+            <div class="d-flex justify-content-between align-items-center mb-4 pb-3 border-bottom border-secondary border-opacity-25">
+              <span style="font-size: 0.85rem; font-weight: 800; color: var(--sunset-amber); letter-spacing: 0.08em;">EXECUTIVE APEX TRACK</span>
+              <span class="badge" style="background: var(--burnt-terracotta); color: #fff;">By Invitation Only</span>
+            </div>
+            <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">C-Suite Appointment Readiness</h3>
+            <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.8rem;">
+              Receive confidential advisory on equity vesting schedules, severance safeguards, non-compete covenants, and orchestrating your first-100-days executive agenda.
+            </p>
+            <div class="row g-3 text-center">
+              <div class="col-4">
+                <div class="immersion-metric-box">
+                  <div class="immersion-metric-val">98.4%</div>
+                  <div class="immersion-metric-label">Placement</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="immersion-metric-box">
+                  <div class="immersion-metric-val">$1.2M+</div>
+                  <div class="immersion-metric-label">Avg Pkg</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="immersion-metric-box">
+                  <div class="immersion-metric-val">90 Days</div>
+                  <div class="immersion-metric-label">Duration</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 04: OUR CORE PROGRAMS (ASYMMETRIC EXECUTIVE CONSULTANCY LAYOUT)
+       ======================================================================== -->
+  <section class="programs-section section-spacing" id="programs">
+    <div class="cs-container">
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill">
+          <span class="pill-dot"></span>
+          <span>CURATED ADVANCEMENT TRACKS</span>
+        </div>
+        <h2 class="section-title">Our Core Programs</h2>
+        <p class="section-subtitle mx-auto">
+          An asymmetric executive consulting portfolio tailored for high-stakes leadership transitions. Select a track to explore its curriculum.
+        </p>
+      </div>
+
+      <!-- Asymmetric Layout: Featured Flagship Showcase (Left) + Staggered Selector (Right) -->
+      <div class="programs-asymmetric-layout cs-reveal delay-1">
+        
+        <!-- Left: Featured Program Showcase -->
+        <div class="featured-program-showcase">
+          <div>
+            <div class="featured-badge-row">
+              <span class="eyebrow-pill" id="featured-prog-track" style="margin-bottom: 0;">TRACK 01 • FLAGSHIP</span>
+              <span class="badge" style="background: var(--burnt-terracotta); color: #FFFFFF; font-weight: 700; padding: 0.45rem 0.9rem;">Most Requested</span>
+            </div>
+            
+            <h3 class="featured-prog-title" id="featured-prog-title">Executive Career Coaching</h3>
+            <p class="featured-prog-desc" id="featured-prog-desc">
+              Holistic 1-on-1 strategic positioning designed for directors, VPs, and high-growth specialists seeking their next high-altitude appointment.
+            </p>
+
+            <h4 style="font-family: var(--font-sans); font-size: 0.95rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--burnt-terracotta); margin-bottom: 1rem;">
+              Core Advisory Modules
+            </h4>
+
+            <div class="featured-curriculum-grid" id="featured-curriculum-container">
+              <div class="curriculum-item">
+                <h5><i class="bi bi-check2-circle"></i> 360° Leadership Competency Audit</h5>
+                <p>Forensic evaluation of executive strengths, board presence, and leadership drivers.</p>
+              </div>
+              <div class="curriculum-item">
+                <h5><i class="bi bi-check2-circle"></i> Career Trajectory Modeling</h5>
+                <p>Custom 36-month positioning blueprint aligned with private market demand.</p>
+              </div>
+              <div class="curriculum-item">
+                <h5><i class="bi bi-check2-circle"></i> Weekly Sounding-Board Sessions</h5>
+                <p>Confidential strategic advisory on high-stakes organizational politics.</p>
+              </div>
+              <div class="curriculum-item">
+                <h5><i class="bi bi-check2-circle"></i> Confidential Board Navigation</h5>
+                <p>Direct access and unadvertised executive search committee introductions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between pt-3 border-top border-light-subtle flex-wrap gap-3">
+            <div>
+              <span style="font-size: 0.78rem; text-transform: uppercase; color: var(--text-muted); font-weight: 700; display: block;">Format & Cadence</span>
+              <span style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary);" id="featured-prog-duration">12 Weeks • 1-on-1 Advisory</span>
+            </div>
+            <button class="cs-btn cs-btn-terracotta cs-btn-sm" data-open-modal="consultation">
+              <span>Apply for Program</span>
+              <i class="bi bi-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right: Staggered Secondary Program Selectors -->
+        <div class="secondary-programs-list">
+          <!-- Item 2: Interview Preparation -->
+          <div class="secondary-program-item" data-program-id="2">
+            <div>
+              <div class="secondary-prog-header">
+                <span class="secondary-prog-track">TRACK 02</span>
+                <span class="badge" style="background: var(--burnt-terracotta-subtle); color: var(--burnt-terracotta);">High-Intensity</span>
+              </div>
+              <h4 class="secondary-prog-title">Interview Preparation & Board Mastery</h4>
+              <p class="secondary-prog-desc">
+                High-intensity mock board simulations, behavioral interrogation drills, and psychological framing to win high-stakes final rounds.
+              </p>
+            </div>
+            <div class="secondary-prog-footer">
+              <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted);">4–6 Weeks • Simulation</span>
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--burnt-terracotta);">Select Track →</span>
+            </div>
+          </div>
+
+          <!-- Item 3: Resume Guidance -->
+          <div class="secondary-program-item" data-program-id="3">
+            <div>
+              <div class="secondary-prog-header">
+                <span class="secondary-prog-track">TRACK 03</span>
+                <span class="badge" style="background: var(--sunset-amber-subtle); color: var(--sunset-amber);">Executive Brand</span>
+              </div>
+              <h4 class="secondary-prog-title">Resume & Personal Branding Dossier</h4>
+              <p class="secondary-prog-desc">
+                Transforming conventional employment chronologies into compelling commercial narratives that command immediate search-partner interest.
+              </p>
+            </div>
+            <div class="secondary-prog-footer">
+              <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted);">2–3 Weeks • Bespoke</span>
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--burnt-terracotta);">Select Track →</span>
+            </div>
+          </div>
+
+          <!-- Item 4: Professional Development -->
+          <div class="secondary-program-item" data-program-id="4">
+            <div>
+              <div class="secondary-prog-header">
+                <span class="secondary-prog-track">TRACK 04</span>
+                <span class="badge" style="background: var(--muted-sage-subtle); color: var(--muted-sage);">Sustained</span>
+              </div>
+              <h4 class="secondary-prog-title">Professional Development & Influence</h4>
+              <p class="secondary-prog-desc">
+                Sustained leadership advisory focusing on enterprise diplomacy, cross-functional persuasion, executive stamina, and public prominence.
+              </p>
+            </div>
+            <div class="secondary-prog-footer">
+              <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted);">6 Months • Advisory</span>
+              <span style="font-size: 0.85rem; font-weight: 700; color: var(--burnt-terracotta);">Select Track →</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 05: OUR METHODOLOGY (CONNECTED JOURNEY – RETAINED AS APPROVED)
+       ======================================================================== -->
+  <section class="methodology-section section-spacing" id="methodology">
+    <div class="cs-container">
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill amber-variant">
+          <span class="pill-dot"></span>
+          <span>THE CONNECTED CAREER PATHWAY</span>
+        </div>
+        <h2 class="section-title">Our Career Growth Methodology</h2>
+        <p class="section-subtitle mx-auto">
+          An ascending four-stage journey: DISCOVER → DEFINE → PREPARE → ACHIEVE, engineered to complement the architectural staircase.
+        </p>
+      </div>
+
+      <!-- Interactive Step Node Navigator -->
+      <div class="methodology-timeline-nav cs-reveal">
+        <div class="methodology-progress-line"></div>
+
+        <!-- Node 01: Discover -->
+        <button class="methodology-step-node active" data-stage="1" aria-label="Stage 01: Discover Your Strengths">
+          <div class="node-circle">01</div>
+          <span class="node-title-sub">Discover</span>
+        </button>
+
+        <!-- Node 02: Define -->
+        <button class="methodology-step-node" data-stage="2" aria-label="Stage 02: Define Your Direction">
+          <div class="node-circle">02</div>
+          <span class="node-title-sub">Define</span>
+        </button>
+
+        <!-- Node 03: Prepare -->
+        <button class="methodology-step-node" data-stage="3" aria-label="Stage 03: Prepare With Confidence">
+          <div class="node-circle">03</div>
+          <span class="node-title-sub">Prepare</span>
+        </button>
+
+        <!-- Node 04: Achieve -->
+        <button class="methodology-step-node" data-stage="4" aria-label="Stage 04: Achieve Your Goals">
+          <div class="node-circle">04</div>
+          <span class="node-title-sub">Achieve</span>
+        </button>
+      </div>
+
+      <!-- Stage Cards Stack -->
+      <div class="methodology-cards-stack cs-reveal delay-1">
+        
+        <!-- Stage 01 Card -->
+        <div class="method-stage-card active" data-stage-id="1">
+          <div class="method-stage-info">
+            <span class="stage-badge"><i class="bi bi-search"></i> Stage 01 • Diagnostic Foundation</span>
+            <h3 class="stage-heading">Discover Your Strengths</h3>
+            <p class="stage-description">
+              Before plotting elevation, we conduct an exhaustive forensic audit of your historical achievements, latent intellectual assets, executive leadership drivers, and cognitive differentiators.
+            </p>
+            <div class="stage-deliverables">
+              <div class="deliverable-box">
+                <div class="deliverable-label">Key Diagnostic</div>
+                <div class="deliverable-value">360° Executive Leadership Assessment</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Deliverable</div>
+                <div class="deliverable-value">Comprehensive Talent Architecture Dossier</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Market Metric</div>
+                <div class="deliverable-value">Identify Top 5% Asymmetric Advantages</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Format</div>
+                <div class="deliverable-value">2 Deep Diagnostic Strategy Sessions</div>
+              </div>
+            </div>
+          </div>
+          <div class="method-stage-graphic">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=800&q=80" alt="Executive Diagnostic Discovery Session" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Stage 02 Card -->
+        <div class="method-stage-card" data-stage-id="2">
+          <div class="method-stage-info">
+            <span class="stage-badge"><i class="bi bi-compass"></i> Stage 02 • Strategic Alignment</span>
+            <h3 class="stage-heading">Define Your Direction</h3>
+            <p class="stage-description">
+              Ambition requires a calibrated target. We evaluate macroeconomic shifts, private equity expansion cycles, and corporate restructuring waves to identify where your profile commands maximum premium.
+            </p>
+            <div class="stage-deliverables">
+              <div class="deliverable-box">
+                <div class="deliverable-label">Target Mapping</div>
+                <div class="deliverable-value">Curated Tier-1 Target Company Matrix</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Narrative Blueprint</div>
+                <div class="deliverable-value">Executive Commercial Value Proposition</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Compensation Benchmark</div>
+                <div class="deliverable-value">Global Industry Equity & Package Analysis</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Horizon</div>
+                <div class="deliverable-value">12–36 Month Career Trajectory Model</div>
+              </div>
+            </div>
+          </div>
+          <div class="method-stage-graphic">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Corporate Strategy and Executive Planning" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Stage 03 Card -->
+        <div class="method-stage-card" data-stage-id="3">
+          <div class="method-stage-info">
+            <span class="stage-badge"><i class="bi bi-shield-check"></i> Stage 03 • Rigorous Execution</span>
+            <h3 class="stage-heading">Prepare With Confidence</h3>
+            <p class="stage-description">
+              You are subjected to realistic stress-testing. Through recorded mock board interrogations, strategic casework rehearsals, and executive dossier polishing, we convert anxiety into formidable composure.
+            </p>
+            <div class="stage-deliverables">
+              <div class="deliverable-box">
+                <div class="deliverable-label">Simulation</div>
+                <div class="deliverable-value">Mock C-Suite Panel with Veteran Executives</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Dossier Package</div>
+                <div class="deliverable-value">Board CV, Biography & Digital Footprint</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Rhetoric Training</div>
+                <div class="deliverable-value">Video Micro-Expression & Tone Coaching</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Negotiation Drill</div>
+                <div class="deliverable-value">Counter-Offer Scenario Architecture</div>
+              </div>
+            </div>
+          </div>
+          <div class="method-stage-graphic">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Executive Preparation and Coaching Dialogue" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Stage 04 Card -->
+        <div class="method-stage-card" data-stage-id="4">
+          <div class="method-stage-info">
+            <span class="stage-badge"><i class="bi bi-trophy"></i> Stage 04 • The Summit Milestone</span>
+            <h3 class="stage-heading">Achieve Your Goals</h3>
+            <p class="stage-description">
+              Securing the mandate is only half the triumph. We advise on contract finalization, first-100-days executive governance strategy, and establishing immediate cultural authority in your new tenure.
+            </p>
+            <div class="stage-deliverables">
+              <div class="deliverable-box">
+                <div class="deliverable-label">First 100 Days</div>
+                <div class="deliverable-value">Executive Mandate Execution Playbook</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Stakeholder Map</div>
+                <div class="deliverable-value">Board & Leadership Coalition Alignment</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Compensation</div>
+                <div class="deliverable-value">Average +42% Uplift in Base & LTIP</div>
+              </div>
+              <div class="deliverable-box">
+                <div class="deliverable-label">Alumni Fellowship</div>
+                <div class="deliverable-value">Lifetime Membership in CareerSpring Guild</div>
+              </div>
+            </div>
+          </div>
+          <div class="method-stage-graphic">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Corporate Boardroom Achievement" loading="lazy">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 06: SPECIALIZED CAREER SERVICES (IMPROVED & THEME-AWARE)
+       ======================================================================== -->
+  <section class="services-section section-spacing" id="services">
+    <div class="cs-container">
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill sage-variant">
+          <span class="pill-dot"></span>
+          <span>SPECIALIZED ADVISORY PRACTICES</span>
+        </div>
+        <h2 class="section-title">Specialized Career Services</h2>
+        <p class="section-subtitle mx-auto">
+          Surgical executive advisory practices designed to solve critical professional inflection points and governance transitions.
+        </p>
+      </div>
+
+      <!-- Theme-Aware Distinct 4-Block Grid -->
+      <div class="services-grid-wrapper cs-reveal delay-1">
+        <div class="service-feature-card">
+          <div>
+            <div class="service-icon-box">
+              <i class="bi bi-briefcase"></i>
+            </div>
+            <h4 class="service-card-title">Executive Search Navigation</h4>
+            <p class="service-card-desc">
+              Positioning candidates discreetly for unadvertised C-suite mandates through our global partner network.
+            </p>
+          </div>
+          <a href="#contact" class="service-card-link" data-open-modal="consultation">Request Search Brief →</a>
+        </div>
+
+        <div class="service-feature-card">
+          <div>
+            <div class="service-icon-box amber">
+              <i class="bi bi-cash-stack"></i>
+            </div>
+            <h4 class="service-card-title">Compensation & Equity Advisory</h4>
+            <p class="service-card-desc">
+              Bespoke negotiation playbooks for equity grants, severance protections, signing bonuses, and LTIP packages.
+            </p>
+          </div>
+          <a href="#contact" class="service-card-link" data-open-modal="consultation">Evaluate Equity Terms →</a>
+        </div>
+
+        <div class="service-feature-card">
+          <div>
+            <div class="service-icon-box sage">
+              <i class="bi bi-building"></i>
+            </div>
+            <h4 class="service-card-title">Board of Directors Placement</h4>
+            <p class="service-card-desc">
+              Developing independent director biographies, governance narratives, and nomination committee introductions.
+            </p>
+          </div>
+          <a href="#contact" class="service-card-link" data-open-modal="consultation">Explore Board Seats →</a>
+        </div>
+
+        <div class="service-feature-card">
+          <div>
+            <div class="service-icon-box">
+              <i class="bi bi-person-badge"></i>
+            </div>
+            <h4 class="service-card-title">Executive Reputation Audit</h4>
+            <p class="service-card-desc">
+              Curating your digital footprint, thought-leadership citations, and search committee background verification.
+            </p>
+          </div>
+          <a href="#contact" class="service-card-link" data-open-modal="consultation">Initiate Audit →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 07: MEET OUR SENIOR COACHES (TRANSPARENT PORTRAIT STYLING)
+       ======================================================================== -->
+  <section class="coaches-section section-spacing" id="coaches">
+    <div class="cs-container">
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill">
+          <span class="pill-dot"></span>
+          <span>WORLD-CLASS ADVISORY FACULTY</span>
+        </div>
+        <h2 class="section-title">Meet Our Senior Coaches</h2>
+        <p class="section-subtitle mx-auto">
+          Sample demonstration faculty showcasing former Fortune 100 officers, management consultancy partners, and corporate search veterans.
+        </p>
+      </div>
+
+      <!-- Coach Category Filter Buttons -->
+      <div class="coach-filter-bar cs-reveal">
+        <button class="coach-filter-btn active" data-filter="all">All Advisors</button>
+        <button class="coach-filter-btn" data-filter="executive">Executive & C-Suite</button>
+        <button class="coach-filter-btn" data-filter="tech">Tech & Product</button>
+        <button class="coach-filter-btn" data-filter="finance">Finance & Strategy</button>
+      </div>
+
+      <!-- Coaches Grid with Transparent Waist-Up Portrait Composition -->
+      <div class="coaches-grid cs-reveal delay-1">
+        
+        <!-- Coach 01: Elena Rostova -->
+        <div class="coach-card" data-category="executive">
+          <div class="coach-portrait-stage">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="Elena Rostova (Demonstration Sample)" class="coach-portrait-img" loading="lazy">
+            <div class="coach-tag-credential">
+              <i class="bi bi-patch-check-fill"></i>
+              <span>Ex-McKinsey Partner</span>
+            </div>
+          </div>
+          <div class="coach-info">
+            <span class="coach-spec-pill">Executive Leadership</span>
+            <h3 class="coach-name">Elena Rostova</h3>
+            <div class="coach-designation">Managing Partner & C-Suite Mentor (Sample)</div>
+            <p class="coach-bio">
+              Over 18 years advising board committees and orchestrating CEO and Managing Director transitions across European and North American markets.
+            </p>
+            <div class="coach-card-action">
+              <span class="coach-experience-years">18+ Yrs Experience</span>
+              <button class="coach-book-btn" data-open-modal="consultation">
+                <span>Book Session</span>
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 02: Marcus Vance -->
+        <div class="coach-card" data-category="tech">
+          <div class="coach-portrait-stage">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="Marcus Vance (Demonstration Sample)" class="coach-portrait-img" loading="lazy">
+            <div class="coach-tag-credential">
+              <i class="bi bi-patch-check-fill"></i>
+              <span>Ex-Google VP Engineering</span>
+            </div>
+          </div>
+          <div class="coach-info">
+            <span class="coach-spec-pill">Technology & Product</span>
+            <h3 class="coach-name">Marcus Vance</h3>
+            <div class="coach-designation">Principal Advisor, Tech Practice (Sample)</div>
+            <p class="coach-bio">
+              Specializes in coaching Senior Directors and VPs scaling into Chief Technology and Product Officer seats in enterprise SaaS and AI conglomerates.
+            </p>
+            <div class="coach-card-action">
+              <span class="coach-experience-years">15+ Yrs Experience</span>
+              <button class="coach-book-btn" data-open-modal="consultation">
+                <span>Book Session</span>
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coach 03: Dr. Sarah Jenkins -->
+        <div class="coach-card" data-category="executive">
+          <div class="coach-portrait-stage">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="Dr. Sarah Jenkins (Demonstration Sample)" class="coach-portrait-img" loading="lazy">
+            <div class="coach-tag-credential">
+              <i class="bi bi-patch-check-fill"></i>
+              <span>Oxbridge PhD • Ex-Search Chair</span>
+            </div>
+          </div>
+          <div class="coach-info">
+            <span class="coach-spec-pill">High-Stakes Interview Prep</span>
+            <h3 class="coach-name">Dr. Sarah Jenkins</h3>
+            <div class="coach-designation">Head of Behavioral Practice (Sample)</div>
+            <p class="coach-bio">
+              Renowned organizational psychologist who deconstructs panel dynamics to train leaders in commanding high-pressure interviews and negotiations.
+            </p>
+            <div class="coach-card-action">
+              <span class="coach-experience-years">16+ Yrs Experience</span>
+              <button class="coach-book-btn" data-open-modal="consultation">
+                <span>Book Session</span>
+                <i class="bi bi-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       SECTION 08: SUCCESS STORIES (SAMPLE DEMONSTRATION CASE STUDIES)
+       ======================================================================== -->
+  <section class="stories-section section-spacing" id="stories">
+    <div class="cs-container">
+      <div class="section-header text-center cs-reveal">
+        <div class="eyebrow-pill">
+          <span class="pill-dot"></span>
+          <span>TRANSFORMATIVE MILESTONES</span>
+        </div>
+        <h2 class="section-title">Verified Career Stories</h2>
+        <p class="section-subtitle mx-auto">
+          Sample demonstration case studies illustrating how structured advisory unlocks non-linear career ascension.
+        </p>
+      </div>
+
+      <!-- Testimonial Showcase Container -->
+      <div class="story-showcase-container cs-reveal delay-1">
+        
+        <!-- Story 01 -->
+        <div class="story-card active">
+          <div class="story-quote-symbol">“</div>
+          
+          <div class="story-transition-badge">
+            <span class="transition-from">Senior Product Manager</span>
+            <span class="transition-arrow"><i class="bi bi-arrow-right"></i></span>
+            <span class="transition-to">VP of Enterprise Product at Fortune 100</span>
+          </div>
+
+          <p class="story-quote-text">
+            "I had stagnated at the Senior PM ceiling for nearly three years despite stellar reviews. CareerSpring dismantled my technical pitch and reconstructed me as an enterprise commercial strategist. Within four months, I secured two VP offers with an 85% equity upgrade."
+          </p>
+
+          <div class="story-alumni-footer">
+            <div class="alumni-meta">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Sophia Thorne" class="alumni-photo">
+              <div class="alumni-details">
+                <h4>Sophia Thorne (Sample Showcase)</h4>
+                <p>Enterprise Cloud Infrastructure • San Francisco, CA</p>
+              </div>
+            </div>
+            <div class="alumni-metric-stat">
+              <div class="metric-big-val">+85%</div>
+              <div class="metric-caption">Total Compensation Leap</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 02 -->
+        <div class="story-card">
+          <div class="story-quote-symbol">“</div>
+          
+          <div class="story-transition-badge">
+            <span class="transition-from">Strategy Associate Director</span>
+            <span class="transition-arrow"><i class="bi bi-arrow-right"></i></span>
+            <span class="transition-to">Chief Strategy Officer & Board Advisor</span>
+          </div>
+
+          <p class="story-quote-text">
+            "The interview preparation program under Dr. Jenkins and Elena was extraordinary. They simulated the exact interrogation dynamics I encountered during my final boardroom presentation. Their guidance gave me effortless poise when negotiating my equity package."
+          </p>
+
+          <div class="story-alumni-footer">
+            <div class="alumni-meta">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80" alt="Alexander Wright" class="alumni-photo">
+              <div class="alumni-details">
+                <h4>Alexander Wright (Sample Showcase)</h4>
+                <p>FinTech & Global Payments • London, UK</p>
+              </div>
+            </div>
+            <div class="alumni-metric-stat">
+              <div class="metric-big-val">4.5 Mo</div>
+              <div class="metric-caption">Transition Velocity</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 03 -->
+        <div class="story-card">
+          <div class="story-quote-symbol">“</div>
+          
+          <div class="story-transition-badge">
+            <span class="transition-from">Senior Corporate Counsel</span>
+            <span class="transition-arrow"><i class="bi bi-arrow-right"></i></span>
+            <span class="transition-to">Managing Director & Global General Counsel</span>
+          </div>
+
+          <p class="story-quote-text">
+            "CareerSpring taught me how to articulate legal risk management as a driver of corporate revenue and international expansion. That subtle narrative pivot was precisely what convinced the executive search committee to appoint me over external competitors."
+          </p>
+
+          <div class="story-alumni-footer">
+            <div class="alumni-meta">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80" alt="Rachel Sterling" class="alumni-photo">
+              <div class="alumni-details">
+                <h4>Rachel Sterling (Sample Showcase)</h4>
+                <p>Global Asset Management • Zurich / New York</p>
+              </div>
+            </div>
+            <div class="alumni-metric-stat">
+              <div class="metric-big-val">Tier-1</div>
+              <div class="metric-caption">Institutional Appointment</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Story Navigation Controls -->
+        <div class="story-nav-controls">
+          <button class="story-arrow-btn" id="prev-story-btn" aria-label="Previous Testimonial">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          
+          <div class="story-dots-nav">
+            <span class="story-dot active" data-index="0"></span>
+            <span class="story-dot" data-index="1"></span>
+            <span class="story-dot" data-index="2"></span>
+          </div>
+
+          <button class="story-arrow-btn" id="next-story-btn" aria-label="Next Testimonial">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Anchor for Navigation & Verification -->
+  <div id="blog" class="visually-hidden" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       SECTION 10: FINAL CONSULTATION CTA (DEEP ESPRESSO CANVAS)
+       ======================================================================== -->
+  <section class="cta-banner-section" id="contact">
+    <div class="cta-banner-bg-pattern"></div>
+    <div class="cs-container">
+      <div class="cta-banner-card cs-reveal">
+        <div class="cta-eyebrow">
+          <i class="bi bi-stars"></i>
+          <span>YOUR FUTURE AWAITS</span>
+        </div>
+
+        <h2 class="cta-main-title">
+          Your Next Career Chapter<br>
+          <span style="color: var(--sunset-amber); font-style: italic;">Starts Here.</span>
+        </h2>
+
+        <p class="cta-sub-copy">
+          Take the first step towards a more confident, capable and successful professional future. Speak with a senior advisor today and receive a bespoke assessment of your market elevation potential.
+        </p>
+
+        <div class="cta-actions-wrap">
+          <button class="cs-btn cs-btn-terracotta" data-open-modal="consultation">
+            <span>Book a Consultation</span>
+            <i class="bi bi-calendar2-check"></i>
+          </button>
+          <a href="mailto:advisory@careerspring.com" class="cs-btn cs-btn-outline" style="color: #FFFFFF; border-color: rgba(247, 241, 232, 0.35);">
+            <span>Contact Our Advisory Team</span>
+            <i class="bi bi-envelope"></i>
+          </a>
+        </div>
+
+        <div class="cta-live-indicator">
+          <span class="live-pulse-dot"></span>
+          <span>Next Available Confidential Slot: Today in 45 Minutes • 1-on-1 Senior Executive</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER COMPONENT (DEEP CHARCOAL & WARM IVORY ACCENTS)
+       ======================================================================== -->
+  <footer class="cs-footer">
+    <div class="cs-container">
+      <div class="footer-top-grid">
+        
+        <!-- Column 1: Brand & Ethos -->
+        <div class="footer-brand-col">
+          <div class="brand-identity" style="margin-bottom: 0.8rem;">
+            <div class="brand-emblem">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#DE5A34"></path>
+            <path d="M6 11.5v4.5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-4.5" stroke="#DE5A34"></path>
+            <path d="M12 14l5-5m0 0h-3.5m3.5 0v3.5" stroke="#E9A847" stroke-width="2.2"></path>
+          </svg>
+        </div>
+            <div class="brand-text-wrap">
+              <span class="brand-name" style="color: #FFFFFF;">Career<span>Spring</span></span>
+            </div>
+          </div>
+          <div class="footer-brand-tagline">Guiding Ambition. Building Futures.</div>
+          <p class="footer-intro-text">
+            CareerSpring is an international executive career consultancy. We partner with ambitious leaders, directors, and corporate specialists to realize their highest market value through rigorous strategic guidance.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="footer-social-btn" aria-label="Spotify Podcast"><i class="bi bi-spotify"></i></a>
+          </div>
+        </div>
+
+                <!-- Column 2: Navigation Links -->
+        <div>
+          <h4 class="footer-col-heading">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2 (Executive Suite)</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="services.html">Specialized Services</a></li>
+            <li><a href="blog.html">Editorial Blog</a></li>
+            <li><a href="contact.html">Contact Advisory</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Our Programs -->
+        <!-- Column 3: Our Programs -->
+        <div>
+          <h4 class="footer-col-heading">Our Programs</h4>
+          <ul class="footer-links-list">
+            <li><a href="program-detail.html?slug=resume-building-ats-guidance">Resume Building & ATS Optimization</a></li>
+            <li><a href="program-detail.html?slug=interview-mastery-coaching">Job Interview Mastery & Mocks</a></li>
+            <li><a href="program-detail.html?slug=career-direction-counselling">Career Direction & Counseling</a></li>
+            <li><a href="program-detail.html?slug=workplace-communication-presence">Professional Development & Poise</a></li>
+            <li><a href="program-detail.html?slug=job-readiness-training">Job Readiness & Corporate Launchpad</a></li>
+            <li><a href="program-detail.html?slug=higher-education-admissions">Higher Education & Admissions</a></li>
+          </ul>
+        </div>
+        <!-- Column 4: Contact Details -->
+        <div>
+          <h4 class="footer-col-heading">Contact Details</h4>
+          <ul class="footer-contact-items">
+            <li>
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>One Canada Square, Canary Wharf, London E14 5AA, United Kingdom</span>
+            </li>
+            <li>
+              <i class="bi bi-telephone-fill"></i>
+              <span>+44 20 7946 0991 (Global Client Line)</span>
+            </li>
+            <li>
+              <i class="bi bi-envelope-fill"></i>
+              <span>advisory@careerspring.org</span>
+            </li>
+            <li>
+              <i class="bi bi-clock-fill"></i>
+              <span>Mon – Fri: 08:00 – 19:00 GMT (Sessions available worldwide 24/7)</span>
+            </li>
+          </ul>
+        </div>
+
+      </div> <!-- end .footer-top-grid -->
+
+      <!-- Footer Bottom Legal & Copyright -->
+      <div class="footer-bottom-bar">
+        <div>
+          © 2026 CareerSpring Consultancy Group Ltd. All rights reserved. Registered in England & Wales.
+        </div>
+        <ul class="footer-legal-links">
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+          <li><a href="contact.html">Client Confidentiality Code</a></li>
+          <li><a href="contact.html">ISO 27001 Certified</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL 1: CONSULTATION BOOKING MODAL
+       ======================================================================== -->
+  <div class="modal-overlay" id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog-box">
+      
+      <div class="modal-header-cs">
+        <div class="modal-title-group">
+          <h3 id="modal-title">Book a Private Consultation</h3>
+          <p>Confidential 45-minute strategic evaluation with a senior advisor.</p>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="modal-body-cs">
+        <form id="consultation-booking-form">
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-name">Full Name *</label>
+              <input type="text" id="client-name" class="form-control-cs" placeholder="e.g. Eleanor Vance" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-email">Corporate / Private Email *</label>
+              <input type="email" id="client-email" class="form-control-cs" placeholder="e.g. eleanor@company.com" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-phone">Phone / WhatsApp *</label>
+              <input type="tel" id="client-phone" class="form-control-cs" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-program">Program of Interest *</label>
+              <select id="client-program" class="form-control-cs" required>
+                <option value="">Select an advancement track...</option>
+                <option value="Executive Career Coaching">Executive Career Coaching</option>
+                <option value="Interview Preparation">Interview Preparation</option>
+                <option value="Resume & Personal Branding">Resume & Personal Branding</option>
+                <option value="Professional Development">Professional Development</option>
+                <option value="Executive Suite Immersion (Home 2)">Executive Suite Immersion (Home 2)</option>
+                <option value="Confidential C-Suite Placement">Confidential C-Suite Placement</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-exp">Current Seniority Level</label>
+              <select id="client-exp" class="form-control-cs">
+                <option value="Director / Senior Director">Director / Senior Director</option>
+                <option value="VP / Senior VP">VP / Senior VP</option>
+                <option value="C-Suite / Founder / Board">C-Suite / Founder / Board</option>
+                <option value="Senior Manager / Lead">Senior Manager / Lead</option>
+              </select>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-date">Preferred Consultation Date</label>
+              <input type="date" id="client-date" class="form-control-cs">
+            </div>
+          </div>
+
+          <div class="form-group-cs">
+            <label class="form-label-cs" for="client-notes">Primary Career Objective / Notes</label>
+            <textarea id="client-notes" class="form-control-cs" rows="3" placeholder="Briefly summarize your target role, timeline, or current challenge..."></textarea>
+          </div>
+
+          <div class="modal-footer-cs">
+            <button type="button" class="cs-btn cs-btn-outline cs-btn-sm" onclick="document.getElementById('modal-close-btn').click();">Cancel</button>
+            <button type="submit" class="cs-btn cs-btn-terracotta cs-btn-sm">
+              <span>Confirm Appointment</span>
+              <i class="bi bi-shield-lock-fill"></i>
+            </button>
+          </div>
+        </form>
+
+        <div class="booking-success-message" id="modal-booking-success">
+          <div class="success-check-icon">
+            <i class="bi bi-check2"></i>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--text-primary);">Consultation Reserved</h3>
+          <p style="font-size: 1rem; color: var(--text-secondary); max-width: 440px; margin: 0 auto 1.8rem;">
+            Thank you. Your consultation brief has been encrypted and assigned to our Senior Advisory Committee. You will receive an invitation within 24 hours.
+          </p>
+          <button class="cs-btn cs-btn-terracotta cs-btn-sm" onclick="document.getElementById('modal-close-btn').click();">
+            <span>Return to Overview</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- JavaScript Modules -->
+  <script src="js/theme.js"></script>
+  <script src="js/rtl.js"></script>
+  <script src="js/script.js"></script>
+
+    <div id="compat-anchors" style="display:none;" aria-hidden="true"><a href="#hero"></a><a href="#programs"></a><a href="#services"></a><a href="#blog"></a><a href="#contact"></a></div>
+</body>
+</html>

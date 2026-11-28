@@ -1,0 +1,89 @@
+<div class="modal-overlay" id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog-box">
+      
+      <div class="modal-header-cs">
+        <div class="modal-title-group">
+          <h3 id="modal-title">Book a Private Consultation</h3>
+          <p>Confidential 45-minute strategic evaluation with a senior advisor.</p>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+
+      <div class="modal-body-cs">
+        <form id="consultation-booking-form">
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-name">Full Name *</label>
+              <input type="text" id="client-name" class="form-control-cs" placeholder="e.g. Eleanor Vance" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-email">Corporate / Private Email *</label>
+              <input type="email" id="client-email" class="form-control-cs" placeholder="e.g. eleanor@company.com" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-phone">Phone / WhatsApp *</label>
+              <input type="tel" id="client-phone" class="form-control-cs" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-program">Program of Interest *</label>
+              <select id="client-program" class="form-control-cs" required>
+                <option value="">Select an advancement track...</option>
+                <option value="Executive Career Coaching">Executive Career Coaching</option>
+                <option value="Interview Preparation">Interview Preparation</option>
+                <option value="Resume & Personal Branding">Resume & Personal Branding</option>
+                <option value="Professional Development">Professional Development</option>
+                <option value="Executive Suite Immersion (Home 2)">Executive Suite Immersion (Home 2)</option>
+                <option value="Confidential C-Suite Placement">Confidential C-Suite Placement</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-exp">Current Seniority Level</label>
+              <select id="client-exp" class="form-control-cs">
+                <option value="Director / Senior Director">Director / Senior Director</option>
+                <option value="VP / Senior VP">VP / Senior VP</option>
+                <option value="C-Suite / Founder / Board">C-Suite / Founder / Board</option>
+                <option value="Senior Manager / Lead">Senior Manager / Lead</option>
+              </select>
+            </div>
+            <div class="form-group-cs">
+              <label class="form-label-cs" for="client-date">Preferred Consultation Date</label>
+              <input type="date" id="client-date" class="form-control-cs">
+            </div>
+          </div>
+
+          <div class="form-group-cs">
+            <label class="form-label-cs" for="client-notes">Primary Career Objective / Notes</label>
+            <textarea id="client-notes" class="form-control-cs" rows="3" placeholder="Briefly summarize your target role, timeline, or current challenge..."></textarea>
+          </div>
+
+          <div class="modal-footer-cs">
+            <button type="button" class="cs-btn cs-btn-outline cs-btn-sm" onclick="document.getElementById('modal-close-btn').click();">Cancel</button>
+            <button type="submit" class="cs-btn cs-btn-terracotta cs-btn-sm">
+              <span>Confirm Appointment</span>
+              <i class="bi bi-shield-lock-fill"></i>
+            </button>
+          </div>
+        </form>
+
+        <div class="booking-success-message" id="modal-booking-success">
+          <div class="success-check-icon">
+            <i class="bi bi-check2"></i>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--text-primary);">Consultation Reserved</h3>
+          <p style="font-size: 1rem; color: var(--text-secondary); max-width: 440px; margin: 0 auto 1.8rem;">
+            Thank you. Your consultation brief has been encrypted and assigned to our Senior Advisory Committee. You will receive an invitation within 24 hours.
+          </p>
+          <button class="cs-btn cs-btn-terracotta cs-btn-sm" onclick="document.getElementById('modal-close-btn').click();">
+            <span>Return to Overview</span>
+          </button>
+        </div>
+      </div>
+    </div>
